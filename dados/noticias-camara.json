@@ -1,7 +1,12 @@
 {
   "source": "https://www.camara.leg.br/noticias/rss/ultimas-noticias",
-  "updated_at": "2026-11-27T21:29:57+00:00",
+  "updated_at": "2026-11-28T20:25:11+00:00",
   "items": [
+    {
+      "title": "Vencedores do concurso Eu e a Lei são premiados na Câmara",
+      "url": "https://www.camara.leg.br/noticias/1323889-vencedores-do-concurso-eu-e-a-lei-sao-premiados-na-camara",
+      "published_at": "2026-11-27T21:43:00+00:00"
+    },
     {
       "title": "Projeto prevê proteção contra ofertas abusivas de crédito para idosos",
       "url": "https://www.camara.leg.br/noticias/1311429-projeto-preve-protecao-contra-ofertas-abusivas-de-credito-para-idosos",
@@ -26,11 +31,6 @@
       "title": "Comissão aprova criação de corredores exclusivos para motos e regras para circulação entre faixas",
       "url": "https://www.camara.leg.br/noticias/1323756-comissao-aprova-criacao-de-corredores-exclusivos-para-motos-e-regras-para-circulacao-entre-faixas",
       "published_at": "2026-11-27T18:47:00+00:00"
-    },
-    {
-      "title": "Comissão aprova direito de associações rurais contestarem dispensa de compra para merenda",
-      "url": "https://www.camara.leg.br/noticias/1323754-comissao-aprova-direito-de-associacoes-rurais-contestarem-dispensa-de-compra-para-merenda",
-      "published_at": "2026-11-27T18:44:00+00:00"
     }
   ]
 }
