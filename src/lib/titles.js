@@ -77,7 +77,7 @@ const editorialTitles = {
   2498317: "Exclui da herança parentes de feminicida que morreu por suicídio",
   2498320: "Suspende regras para entidades e atletas de tiro esportivo",
   2498336: "Abre crédito extraordinário de R$ 27.441.492 para o Supremo Tribunal Federal",
-  2498344: "Exige relatórios semestrais sobre vagas ocupadas por trabalhadores com deficiência ou reabilitados",
+  2498344: "Exige relatório semestral sobre vagas de pessoas com deficiência ou reabilitadas",
   2498354: "Permite a servidores advogar fora do expediente, sem conflito de interesses",
   2498358: "Suspende regras médicas de atendimento a pessoas com incongruência ou disforia de gênero",
   2498367: "Proíbe usar registros indígenas de nascimento e óbito no lugar do registro civil",
