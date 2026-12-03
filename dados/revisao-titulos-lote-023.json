@@ -831,33 +831,35 @@
       "id": 2506620,
       "reference": "PL 2182/2025",
       "ementa_sha256": "3f7d5712ad6d9856a8a36bc4032f4f38502db69c5c8ed19b6f44bc62db095bd4",
-      "title": "Proíbe descontos automáticos em benefícios previdenciários sem autorização expressa do beneficiário",
+      "title": "Benefícios previdenciários só podem ter descontos com autorização do titular",
       "editorial_status": "already_adequate",
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2506620",
       "official_sheet_consulted": false,
       "publication_status": "pending_deployment",
-      "published_commit": "93169618253ba8e5bd0300adee67dd625fc88a9c",
+      "published_commit": "9d60ccc6bb4d38b1f2577b20c5c3cfff300d1045",
       "visual_status": "pending",
       "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium Newsreader em 1440, 375 e 320 px no workflow Validar layout dos títulos.",
-      "visual_commit": null
+      "visual_note": "Falha anterior: seis linhas no destaque a 320 px com Newsreader (workflow 47093933553). Título encurtado; aguarda nova checagem.",
+      "visual_commit": null,
+      "visual_retry_required": true
     },
     {
       "id": 2506625,
       "reference": "PRC 40/2025",
       "ementa_sha256": "9a682f1ade730bf7af65957624b7eb47e36d8ca49b3c0f52c512cf2c4db7a22c",
-      "title": "Câmara pode criar prêmio anual para profissionais de enfermagem que promovam a saúde pública",
+      "title": "Prêmio Anna Nery pode homenagear profissionais de enfermagem",
       "editorial_status": "revised",
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2506625",
       "official_sheet_consulted": false,
       "publication_status": "pending_deployment",
-      "published_commit": "93169618253ba8e5bd0300adee67dd625fc88a9c",
+      "published_commit": "9d60ccc6bb4d38b1f2577b20c5c3cfff300d1045",
       "visual_status": "pending",
       "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium Newsreader em 1440, 375 e 320 px no workflow Validar layout dos títulos.",
-      "visual_commit": null
+      "visual_note": "Falha anterior: seis linhas no destaque a 320 px com Newsreader (workflow 47093933553). Título encurtado; aguarda nova checagem.",
+      "visual_commit": null,
+      "visual_retry_required": true
     },
     {
       "id": 2506626,
@@ -1610,6 +1612,20 @@
       "visual_checked_at": null,
       "visual_note": "Aguardando checagem Chromium Newsreader em 1440, 375 e 320 px no workflow Validar layout dos títulos.",
       "visual_commit": null
+    }
+  ],
+  "visual_retry_history": [
+    {
+      "workflow_run": "https://github.com/igortarcizio/oquemuda/actions/runs/47093933553",
+      "checked_at": "2026-12-03T11:14:40.376Z",
+      "font": "Newsreader",
+      "width": 320,
+      "failed_ids": [
+        2506620,
+        2506625
+      ],
+      "reason": "Dois títulos ocuparam seis linhas no card de destaque; limite de cinco linhas.",
+      "action": "Títulos encurtados e nova validação solicitada."
     }
   ]
 }
