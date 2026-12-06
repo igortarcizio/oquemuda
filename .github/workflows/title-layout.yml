@@ -18,6 +18,7 @@ on:
       - 'dados/revisao-titulos-lote-023.json'
       - 'dados/revisao-titulos-lote-024.json'
       - 'dados/revisao-titulos-lote-025.json'
+      - 'dados/revisao-titulos-lote-026.json'
       - '.github/workflows/title-layout.yml'
 permissions:
   contents: read
@@ -32,7 +33,7 @@ jobs:
           node-version: '22'
       - run: npm install --no-save playwright@1.56.1 @fontsource/newsreader
       - run: npx playwright install --with-deps chromium
-      - run: node scripts/verify_title_layout.mjs dados/revisao-titulos-lote-013.json dados/revisao-titulos-regras-011.json dados/revisao-titulos-lote-014.json dados/revisao-titulos-lote-015.json dados/revisao-titulos-lote-016.json dados/revisao-titulos-lote-017.json dados/revisao-titulos-lote-018.json dados/revisao-titulos-lote-019.json dados/revisao-titulos-lote-020.json dados/revisao-titulos-lote-021.json dados/revisao-titulos-lote-022.json dados/revisao-titulos-lote-023.json dados/revisao-titulos-lote-024.json dados/revisao-titulos-lote-025.json
+      - run: node scripts/verify_title_layout.mjs dados/revisao-titulos-lote-013.json dados/revisao-titulos-regras-011.json dados/revisao-titulos-lote-014.json dados/revisao-titulos-lote-015.json dados/revisao-titulos-lote-016.json dados/revisao-titulos-lote-017.json dados/revisao-titulos-lote-018.json dados/revisao-titulos-lote-019.json dados/revisao-titulos-lote-020.json dados/revisao-titulos-lote-021.json dados/revisao-titulos-lote-022.json dados/revisao-titulos-lote-023.json dados/revisao-titulos-lote-024.json dados/revisao-titulos-lote-025.json dados/revisao-titulos-lote-026.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
