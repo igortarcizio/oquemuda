@@ -60,6 +60,7 @@ export function isReviewed(editorial={}){
 
 
 const editorialTitles = {
+  344542: "Governo federal deverá entregar dados e apoio técnico à equipe de transição",
   2517837: "Receptação terá penas mais altas para pessoas e empresas",
   2517838: "Participação ou financiamento de organização criminosa terá pena maior",
   2517839: "Bens apreendidos de condenados serão divididos igualmente entre União e estados",
