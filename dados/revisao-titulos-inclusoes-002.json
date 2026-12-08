@@ -3,9 +3,9 @@
   "review_scope": "late_insertions_before_stable_cursor",
   "source_table": "public.proposicoes",
   "source_project": "ltihbrlamevhmjjlsphc",
-  "publication_status": "pending_deployment",
-  "visual_checked_at": null,
-  "visual_retry_required": true,
+  "publication_status": "confirmed",
+  "visual_checked_at": "2026-12-08T11:16:19.481Z",
+  "visual_retry_required": false,
   "records": [
     {
       "id": 344542,
@@ -16,12 +16,12 @@
       "review_reason": "new_row_before_cursor",
       "official_source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176613",
       "official_sheet_consulted": true,
-      "publication_status": "pending_deployment",
-      "published_commit": "54d76bcb825477fcfcde0b2200559f440b63cc26",
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "366059bb6711a851cf9066ef2205a61cb9e19477",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-08T11:16:19.481Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; workflow 48048013116. GitHub Pages publicado no workflow 48048013211.",
+      "visual_commit": "366059bb6711a851cf9066ef2205a61cb9e19477"
     }
   ]
 }
