@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "review_scope": "late_insertions_before_stable_cursor",
+  "source_table": "public.proposicoes",
+  "source_project": "ltihbrlamevhmjjlsphc",
+  "publication_status": "pending_deployment",
+  "visual_checked_at": null,
+  "visual_retry_required": true,
+  "records": [
+    {
+      "id": 344542,
+      "reference": "PL 5990/2026",
+      "ementa_sha256": "fd1075c46c764857453530c2dbe06250780e441f9edd4a7aea620f72aed24ebf",
+      "title": "Governo federal deverá entregar dados e apoio técnico à equipe de transição",
+      "editorial_status": "revised",
+      "review_reason": "new_row_before_cursor",
+      "official_source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176613",
+      "official_sheet_consulted": true,
+      "publication_status": "pending_deployment",
+      "published_commit": "54d76bcb825477fcfcde0b2200559f440b63cc26",
+      "visual_status": "pending",
+      "visual_checked_at": null,
+      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
+      "visual_commit": null
+    }
+  ]
+}
