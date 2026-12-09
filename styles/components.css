@@ -81,10 +81,30 @@ button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{ou
 .editorial-section+.section-head{margin-top:0}
 @media(max-width:600px){
  .editorial-heading{align-items:start;gap:10px}
- .editorial-kicker{display:none}
  .editorial-support-grid{grid-template-columns:1fr}
  .editorial-section{padding-bottom:28px}
 }
+
+/* "Propostas em foco": título maior, marcador no "DESTAQUES", data da seleção diária
+   e cards com sombra, para separar os destaques da lista sem mudar o fundo da página. */
+.editorial-section{padding:6px 0 44px}
+.editorial-section .editorial-heading{padding:30px 0 26px}
+.editorial-section .editorial-heading .eyebrow{display:flex;align-items:center;gap:9px}
+.editorial-section .editorial-heading .eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--signal);box-shadow:0 0 0 4px oklch(.635 .186 31.8 / .18)}
+.editorial-section .editorial-heading h2{font-size:clamp(34px,3.6vw,46px)}
+.editorial-section .editorial-heading .editorial-subtitle{font-size:15px}
+.editorial-section .editorial-heading .textlink{display:inline-flex;align-items:center;min-height:44px;margin-top:2px;text-decoration:underline;text-decoration-color:var(--signal);text-underline-offset:4px}
+.editorial-section .editorial-heading .textlink:hover{color:var(--signal-ink)}
+.editorial-section .editorial-kicker{color:var(--text);font-size:13px;background:#fff;border:1px solid var(--line-strong);border-radius:999px;padding:6px 12px}
+.editorial-section .editorial-kicker[hidden]{display:none}
+.editorial-section .card,.editorial-section .editorial-feature{border-color:transparent;box-shadow:0 14px 34px -22px oklch(.241 .024 241.4 / .45)}
+.editorial-section .card:hover{border-color:var(--area)}
+.editorial-section .civic-card:focus-within,.editorial-section .editorial-feature:focus-within{box-shadow:0 0 0 3px var(--focus),0 14px 34px -22px oklch(.241 .024 241.4 / .45)}
+@media(max-width:600px){
+ .editorial-section .editorial-heading{padding:26px 0 20px}
+ .editorial-section .editorial-kicker{align-self:flex-start}
+}
+
 
 /* Região exclusiva de leitores de tela: mantém aria-live sem repetir o contador visualmente. */
 .sr-only:not(:focus):not(:active){position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important;clip-path:inset(50%)!important}

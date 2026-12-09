@@ -224,6 +224,11 @@ function renderEditorial(){
   selectEditorial(window.OBM_DATA?.items||[],window.OBM_EDITORIAL||{},state.items,{max:3,year:Number(DEFAULT_YEAR)});
  if(selected.length!==3)return;
  for(const p of selected)if(p.statusVerificado)statusCache.set(p.id,p.statusVerificado);
+ // Data da seleção diária, para o leitor perceber que os destaques mudam; some na reserva local.
+ const kicker=$('editorialKicker'),picked=selected===state.featuredResult?.items&&state.featuredResult?.updatedAt;
+ const pickedDay=picked?new Date(state.featuredResult.updatedAt):null;
+ kicker.hidden=!pickedDay||isNaN(pickedDay);
+ kicker.textContent=kicker.hidden?'':'Seleção de '+pickedDay.toLocaleDateString('pt-BR',{day:'numeric',month:'long',timeZone:'America/Sao_Paulo'});
  $('editorialFeature').innerHTML=editorialFeature(selected[0],cachedStatus(selected[0].id),isSaved(selected[0].id));
  $('editorialSupporting').innerHTML=selected.slice(1).map(p=>card(p,cachedStatus(p.id),isSaved(p.id),{highlight:true})).join('');
  section.hidden=false;
