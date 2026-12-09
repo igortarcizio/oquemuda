@@ -75,7 +75,7 @@ const editorialTitles = {
   2519698: "Torna feriado nacional o Dia de Bernadete Pacífico e da Consciência Quilombola",
   2519699: "Exige medidas de proteção a entregadores por aplicativo em acidentes e desastres",
   2519702: "Reúne em uma lei as normas de inclusão das pessoas com deficiência",
-  2519715: "Revoga as leis federais que regulam as apostas de quota fixa",
+  2519715: "Revoga regras federais sobre apostas de quota fixa",
   2519718: "Obriga farmácias a medir gratuitamente pressão e glicemia dos clientes",
   2519725: "Destina parte do lucro líquido de plataformas de apostas a projetos sociais",
   2519726: "Exige visitas supervisionadas a filhos quando um dos pais comete violência familiar",
