@@ -1,7 +1,7 @@
 // Resumo gerado por IA a partir do texto integral (tabela resumos_ia, preenchida por
 // scripts/resumir_propostas.py). Só substitui o resumo automático; o texto validado
 // pela redação continua com prioridade.
-import {changeSectionFor,hasValidatedEditorial,AI_NOTICE_HTML} from './components.js?v=editorial-titles-lote-030';
+import {changeSectionFor,hasValidatedEditorial,AI_NOTICE_HTML} from './components.js?v=foco-resumo-ia-1';
 import {hasCuratedTitle} from '../lib/titles.js?v=editorial-titles-lote-030';
 import {rememberAiTitles} from '../lib/ai-titles.js';
 
@@ -81,6 +81,27 @@ export async function fetchAiTitles(ids,{fetchImpl=globalThis.fetch}={}){
     rememberAiTitles([...titleCache.entries()].filter(([id])=>want.includes(id)));
   }catch{}
   return titleCache;
+}
+/**
+ * Resumo e áreas afetadas da IA para os destaques ("Propostas em foco"), numa só consulta.
+ * Retorna Map id -> {resumo, areas}; falha ou ausência devolve o Map vazio (o card fica como antes).
+ */
+export async function fetchAiHighlights(ids,{fetchImpl=globalThis.fetch}={}){
+  const want=[...new Set(ids.map(Number))].filter(id=>Number.isInteger(id)&&id>0);
+  const out=new Map();
+  if(!want.length)return out;
+  const q=new URLSearchParams({select:'proposicao_id,resumo,areas',proposicao_id:'in.('+want.join(',')+')',resumo:'not.is.null'});
+  try{
+    const res=await fetchImpl(URL_RESUMOS+'?'+q.toString(),{headers:{apikey:KEY,Accept:'application/json'}});
+    const rows=res.ok?await res.json():[];
+    for(const r of Array.isArray(rows)?rows:[]){
+      const resumo=typeof r?.resumo==='string'?r.resumo.trim():'';
+      if(!resumo)continue;
+      const areas=Array.isArray(r.areas)?r.areas.filter(a=>typeof a==='string'&&a.trim()).map(a=>a.trim()).slice(0,4):[];
+      out.set(Number(r.proposicao_id),{resumo,areas});
+    }
+  }catch{}
+  return out;
 }
 /**
  * Busca os títulos curtos antes de desenhar a lista, sem atrasá-la: espera no máximo
