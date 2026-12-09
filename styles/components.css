@@ -430,5 +430,3 @@ abbr.history-org{text-decoration:none;cursor:help}
    Se a busca não responder, aparece sozinho depois de 2,5 s. */
 .card-link[data-ai-wait]{opacity:0;animation:ai-title-reveal 0s linear 2.5s forwards}
 @keyframes ai-title-reveal{to{opacity:1}}
-/* Selo do resumo gerado por IA nos destaques: neutro, para não se confundir com "Explicado pela redação". */
-.seal.ai-seal{color:var(--text);background:#fff;border-color:var(--line-strong);font-weight:500}

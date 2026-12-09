@@ -1,7 +1,7 @@
 // Resumo gerado por IA a partir do texto integral (tabela resumos_ia, preenchida por
 // scripts/resumir_propostas.py). Só substitui o resumo automático; o texto validado
 // pela redação continua com prioridade.
-import {changeSectionFor,hasValidatedEditorial,AI_NOTICE_HTML} from './components.js?v=foco-resumo-ia-1';
+import {changeSectionFor,hasValidatedEditorial,AI_NOTICE_HTML} from './components.js?v=foco-resumo-ia-3';
 import {hasCuratedTitle} from '../lib/titles.js?v=editorial-titles-lote-030';
 import {rememberAiTitles} from '../lib/ai-titles.js';
 
@@ -86,9 +86,14 @@ export async function fetchAiTitles(ids,{fetchImpl=globalThis.fetch}={}){
  * Resumo e áreas afetadas da IA para os destaques ("Propostas em foco"), numa só consulta.
  * Retorna Map id -> {resumo, areas}; falha ou ausência devolve o Map vazio (o card fica como antes).
  */
+const highlightCache=new Map(); // id -> {resumo, areas} ou null (sem resumo)
+/** Resumo da IA já conhecido para um destaque (undefined se ainda não consultado). */
+export function cachedAiHighlight(id){return highlightCache.get(Number(id))}
 export async function fetchAiHighlights(ids,{fetchImpl=globalThis.fetch}={}){
-  const want=[...new Set(ids.map(Number))].filter(id=>Number.isInteger(id)&&id>0);
+  const all=[...new Set(ids.map(Number))].filter(id=>Number.isInteger(id)&&id>0);
   const out=new Map();
+  for(const id of all){const r=highlightCache.get(id);if(r)out.set(id,r)}
+  const want=all.filter(id=>!highlightCache.has(id));
   if(!want.length)return out;
   const q=new URLSearchParams({select:'proposicao_id,resumo,areas',proposicao_id:'in.('+want.join(',')+')',resumo:'not.is.null'});
   try{
@@ -100,6 +105,8 @@ export async function fetchAiHighlights(ids,{fetchImpl=globalThis.fetch}={}){
       const areas=Array.isArray(r.areas)?r.areas.filter(a=>typeof a==='string'&&a.trim()).map(a=>a.trim()).slice(0,4):[];
       out.set(Number(r.proposicao_id),{resumo,areas});
     }
+    // Só marca "sem resumo" quando a consulta respondeu; falha de rede tenta de novo na próxima vez.
+    if(res.ok)for(const id of want)highlightCache.set(id,out.get(id)||null);
   }catch{}
   return out;
 }

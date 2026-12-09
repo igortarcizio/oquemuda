@@ -40,8 +40,7 @@ export function badge(status,highlight=false){
  const label=highlight&&data.label===STATUS.introduced.label?'Nova proposta':data.label;
  return '<span class="status-badge '+safeText(data.tone)+(highlight?' stage':'')+'" title="'+safeText(data.detail||data.label)+'">'+safeText(label)+'</span>';
 }
-// Destaques sem texto da redação usam o resumo da IA (p.aiResumo / p.aiAreas); o selo deixa claro de onde veio.
-const AI_SEAL='<span class="seal ai-seal" title="Resumo gerado por inteligência artificial a partir do texto integral da proposta. Confira o texto oficial.">Resumo por IA</span>';
+// Destaques sem texto da redação usam o resumo da IA (p.aiResumo / p.aiAreas); o aviso de IA fica na ficha da proposta.
 const aiLead=(p,reviewed)=>!reviewed&&typeof p.aiResumo==='string'&&p.aiResumo.trim()?p.aiResumo.trim():'';
 const SEAL='<span class="seal"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Explicado pela redação</span>';
 const saveButton=(p,saved,label='+ Salvar')=>'<button class="savebtn '+(saved?'saved':'')+'" type="button" data-save="'+Number(p.id)+'" aria-pressed="'+String(saved)+'" aria-label="'+(saved?'Remover dos salvos':'Salvar')+' '+safeText(ref(p))+'">'+(saved?'✓ Salvo':label)+'</button>';
@@ -91,7 +90,7 @@ export function card(p,status,saved,{highlight=false}={}){
    '<h3><a class="card-link" href="#/tema/'+Number(p.id)+'"'+titleWait(p,e,reviewed)+'>'+safeText(cardTitle(p,e,reviewed))+'</a></h3>'+
    (reviewed?'<p class="card-lead">'+safeText(conciseImpact(e.impacto))+'</p>':highlight&&ai?'<p class="card-lead">'+safeText(conciseImpact(ai,160))+'</p>':laws?'<p class="changes"><b>Altera:</b> '+safeText(laws)+'</p>':'')+
    subjectLinks(p)+
-   '<div class="card-bottom">'+(reviewed?SEAL:highlight&&ai?AI_SEAL:'<span class="read-hint" aria-hidden="true">Ler ficha →</span>')+cardActions(p,e,saved)+'</div></article>';
+   '<div class="card-bottom">'+(reviewed?SEAL:'<span class="read-hint" aria-hidden="true">Ler ficha →</span>')+cardActions(p,e,saved)+'</div></article>';
 }
 
 /**
@@ -106,7 +105,7 @@ export function editorialFeature(p,status,saved){
  const publicos=own.length?own:(!reviewed&&ai&&Array.isArray(p.aiAreas)?p.aiAreas.filter(Boolean):[]);
  return '<article class="editorial-feature" data-area="'+safeText(area)+'">'+
    '<div class="feature-main">'+
-    '<div class="meta-row">'+statusSlot(p,status,true)+topicLabel(area)+(reviewed?SEAL:ai?AI_SEAL:'')+'</div>'+
+    '<div class="meta-row">'+statusSlot(p,status,true)+topicLabel(area)+(reviewed?SEAL:'')+'</div>'+
     '<p class="docref">'+safeText(ref(p))+' · apresentado em '+safeText(dateBR(p.dataApresentacao))+'</p>'+
     '<h3 class="'+(reviewed?'':'auto')+'"><a class="card-link" href="#/tema/'+Number(p.id)+'"'+titleWait(p,e,reviewed)+'>'+safeText(cardTitle(p,e,reviewed))+'</a></h3>'+
     (lead?'<p class="feature-lead">'+safeText(lead)+'</p>':'')+

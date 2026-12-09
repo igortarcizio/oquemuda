@@ -5,13 +5,13 @@ import {STATUS,APPROVED_CODES,CLOSED_CODES} from './lib/status.js?v=status-apres
 import {jointListHTML} from './lib/apensacao.js';
 import {parseSearch,refLabel} from './lib/search.js?v=busca-texto-1';
 import {getSaved,isSaved,toggleSaved,savedCount} from './lib/storage.js';
-import {card,editorialFeature,skeleton,pagination,detailPage,infoPage,badge} from './ui/components.js?v=foco-resumo-ia-1';
+import {card,editorialFeature,skeleton,pagination,detailPage,infoPage,badge} from './ui/components.js?v=foco-resumo-ia-3';
 import {toggleHistory} from './lib/tramitacoes.js?v=senado-1';
 import {filterVotes} from './lib/votacoes.js?v=status-apresentada';
 import {editorialAllowed,selectEditorial} from './lib/editorial.js';
 import {mountRelated,stopRelated} from './ui/related-proposals.js';
 import {mountVotes,stopVotes} from './ui/reader-votes.js?v=modulos-2';
-import {mountAiSummary,stopAiSummary,watchCardTitles,prefetchAiTitles,fetchAiHighlights} from './ui/ai-summary.js?v=foco-resumo-ia-1';
+import {mountAiSummary,stopAiSummary,watchCardTitles,prefetchAiTitles,fetchAiHighlights,cachedAiHighlight} from './ui/ai-summary.js?v=foco-resumo-ia-3';
 import {mountReport,stopReport} from './ui/report-problem.js?v=1';
 import {openShare,closeShare} from './ui/share-menu.js?v=1';
 
@@ -211,6 +211,18 @@ function loader(){
  $('pagination').innerHTML='';$('listSubtitle').textContent='Consultando propostas…';
  announce('Consultando propostas. Aguarde.');
 }
+// Destaques sem texto da redação ganham o resumo e as áreas afetadas da IA (frase sob o título e "Quem pode ser afetado").
+function attachAiHighlights(items){
+ for(const p of items||[]){const r=cachedAiHighlight(p.id);if(r){p.aiResumo=r.resumo;p.aiAreas=r.areas}}
+}
+function loadAiHighlights(ids){
+ fetchAiHighlights(ids).then(found=>{
+  if(!found.size)return;
+  const items=state.featuredResult?.items;
+  if(!items?.some(p=>found.has(Number(p.id))&&!p.aiResumo))return;
+  if(state.view==='explorar')renderEditorial();
+ }).catch(()=>{});
+}
 function renderEditorial(){
  const section=$('editorialSection');
  section.hidden=true;
@@ -223,6 +235,7 @@ function renderEditorial(){
   state.featuredResult.items:
   selectEditorial(window.OBM_DATA?.items||[],window.OBM_EDITORIAL||{},state.items,{max:3,year:Number(DEFAULT_YEAR)});
  if(selected.length!==3)return;
+ attachAiHighlights(selected);
  for(const p of selected)if(p.statusVerificado)statusCache.set(p.id,p.statusVerificado);
  // Data da seleção diária, para o leitor perceber que os destaques mudam; some na reserva local.
  const kicker=$('editorialKicker'),picked=selected===state.featuredResult?.items&&state.featuredResult?.updatedAt;
@@ -312,9 +325,9 @@ async function showList(){
   // Títulos curtos antes de desenhar: o card já nasce com eles (sem piscar o título longo).
   if(state.featuredResult?.items?.length){
    const ids=state.featuredResult.items.map(p=>p.id);
-   // Resumo e áreas da IA para os destaques sem texto da redação (frase sob o título e "Quem pode ser afetado").
-   const [,ai]=await Promise.all([prefetchAiTitles(ids),Promise.race([fetchAiHighlights(ids),new Promise(r=>setTimeout(()=>r(null),1500))])]);
-   if(ai)for(const p of state.featuredResult.items){const r=ai.get(Number(p.id));if(r){p.aiResumo=r.resumo;p.aiAreas=r.areas}}
+   // Resumo da IA dos destaques: não segura a página; quando chegar, os cards são redesenhados.
+   loadAiHighlights(ids);
+   await prefetchAiTitles(ids);
   }
   if(id!==sequence)return;
   renderEditorial();
