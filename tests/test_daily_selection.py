@@ -64,6 +64,13 @@ class NewProposalTests(unittest.TestCase):
         fresh=selector.fresh_new(PREVIOUS,[proposal(55),proposal(56),proposal(66,ementa=EDUCATION)])
         self.assertEqual({t for _,t in fresh},{"Saúde","Educação"})
 
+def previous_with(pauta=12, aprovada=13, nova=11):
+    """Seleção anterior no formato atual, com o critério de cada posição."""
+    when="2026-11-10T12:00:00Z"
+    return [{"posicao":1,"proposicao_id":pauta,"selecionado_em":when,"criterio":"etapa_pauta_v2"},
+            {"posicao":2,"proposicao_id":aprovada,"selecionado_em":when,"criterio":"etapa_aprovada_v2"},
+            {"posicao":3,"proposicao_id":nova,"selecionado_em":when,"criterio":"etapa_nova_v2"}]
+
 class StageTests(unittest.TestCase):
     def test_three_stages_in_order(self):
         rows=selector.compose(PREVIOUS,[proposal(55)],[staged(200,924)],[staged(300,926,ementa=CONSUMO)],TODAY)
@@ -123,6 +130,36 @@ class StageTests(unittest.TestCase):
     def test_ignores_party_affiliation(self):
         with_party=dict(staged(800,924),partido="XYZ",autor="Fulano")
         self.assertEqual(selector.stage_relevance(with_party),selector.stage_relevance(staged(801,924)))
+
+    def test_stage_rotates_instead_of_repeating_yesterday(self):
+        a=staged(900,924,when="2026-11-10T10:00:00")
+        b=staged(901,924,when="2026-11-08T10:00:00")
+        c=staged(902,924,when="2026-11-05T10:00:00")
+        for yesterday,today in ((900,901),(901,902),(902,900)):
+            rows=selector.compose(previous_with(pauta=yesterday),[],[a,b,c],[],TODAY)
+            self.assertEqual(ids(rows)[0],today)
+            self.assertEqual(rows[0]["criterio"],"etapa_pauta_v2")
+
+    def test_approved_slot_rotates_too(self):
+        a=staged(910,926,when="2026-11-10T10:00:00")
+        b=staged(911,926,when="2026-11-08T10:00:00")
+        self.assertEqual(ids(selector.compose(previous_with(aprovada=910),[],[],[a,b],TODAY))[1],911)
+
+    def test_rotation_uses_reserve_window_when_short_one_has_a_single_candidate(self):
+        recent=staged(920,924,when="2026-11-10T10:00:00")
+        older=staged(921,924,when="2026-10-01T10:00:00")
+        self.assertEqual(ids(selector.compose(previous_with(pauta=920),[],[recent,older],[],TODAY))[0],921)
+
+    def test_single_candidate_stays_when_there_is_no_alternative(self):
+        only=staged(930,924)
+        self.assertEqual(ids(selector.compose(previous_with(pauta=930),[],[only],[],TODAY))[0],930)
+
+    def test_weak_candidates_stay_out_of_rotation(self):
+        strong=staged(940,924,ementa="Garante aos trabalhadores e às famílias ampliação da licença e do salário-maternidade no emprego formal e acesso à escola.")
+        weak=staged(941,924,ementa="Altera a Lei nº 9.999 para dispor sobre o registro de motoristas em cadastro administrativo nacional.")
+        self.assertGreater(selector.stage_relevance(strong)[0]-selector.stage_relevance(weak)[0],selector.ROTATION_MARGIN)
+        self.assertIsNotNone(selector.stage_relevance(weak))
+        self.assertEqual(ids(selector.compose(previous_with(pauta=940),[],[strong,weak],[],TODAY))[0],940)
 
     def test_incomplete_previous_selection_changes_nothing(self):
         self.assertEqual(selector.compose(PREVIOUS[:2],[proposal(55)],[staged(200,924)],[],TODAY),[])

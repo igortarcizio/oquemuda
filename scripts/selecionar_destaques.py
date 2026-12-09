@@ -5,6 +5,8 @@ Três posições, cada uma de uma etapa da tramitação na Câmara:
   1. pronta para pauta (situação 924);
   2. aprovada na Câmara ou já transformada em lei;
   3. nova proposta (só troca quando surge uma nova qualificada).
+As etapas fazem rodízio diário entre as melhores candidatas, sem repetir
+o destaque do dia anterior quando há alternativa.
 Sem candidata numa etapa, a posição recebe outra proposta nova qualificada
 e, em último caso, um destaque anterior: nunca fica vazia. Preserva os
 destaques anteriores na falta de dados ou de disponibilidade do Supabase.
@@ -44,6 +46,8 @@ PUBLIC = re.compile(r"\b(pessoas|familias|criancas|adolescentes|idosos|mulheres|
 VOTING_CODES = (924,)
 APPROVED_CODES = (926, 1070, 1150, 1160, 1293, 1294, 1303, 939, 1140)
 STAGE_WINDOWS = (21, 60)  # dias desde a última movimentação; o segundo é a reserva
+ROTATION_SIZE = 5    # quantas candidatas de cada etapa entram no rodízio diário
+ROTATION_MARGIN = 3  # pontos abaixo da melhor que ainda entram no rodízio
 STAGE_TYPES = {"PL", "PLP", "PEC", "MPV", "PDL"}
 # Atos de rotina que chegam ao Plenário em bloco e não mudam o cotidiano.
 STAGE_EXCLUDE = (
@@ -102,24 +106,47 @@ def stage_relevance(row):
 def stage_date(row):
     return str(row.get("etapa_em") or "")[:19]
 
-def best_stage(candidates, used_ids, used_topics, today):
-    """Melhor candidata da etapa: janela curta primeiro, depois a reserva.
+def stage_pool(candidates, used_ids, used_topics, today):
+    """Candidatas da etapa em ordem de preferência, para o rodízio diário.
 
+    Janela curta primeiro; se ela tiver menos de duas, completa com a reserva.
     Ordem: pontuação, tema ainda não usado nos outros destaques, movimentação mais recente.
+    Só entram as ROTATION_SIZE melhores e as que ficam a até ROTATION_MARGIN pontos da primeira.
     """
+    pool, seen = [], set()
     for days in STAGE_WINDOWS:
         since = (today - dt.timedelta(days=days)).isoformat()
         scored = []
         for p in candidates:
-            if int(p["id"]) in used_ids or stage_date(p)[:10] < since:
+            pid = int(p["id"])
+            if pid in used_ids or pid in seen or stage_date(p)[:10] < since:
                 continue
             value = stage_relevance(p)
             if value is not None:
-                scored.append((value[0], value[1] not in used_topics, stage_date(p), int(p["id"]), value[1]))
-        if scored:
-            scored.sort(reverse=True)
-            return scored[0][3], scored[0][4]
-    return None, None
+                scored.append((value[0], value[1] not in used_topics, stage_date(p), pid, value[1]))
+        scored.sort(reverse=True)
+        pool.extend(scored)
+        seen.update(s[3] for s in scored)
+        if len(pool) >= 2:
+            break
+    if not pool:
+        return []
+    floor = pool[0][0] - ROTATION_MARGIN
+    return [(s[3], s[4]) for s in pool if s[0] >= floor][:ROTATION_SIZE]
+
+def best_stage(candidates, used_ids, used_topics, today, previous_id=None):
+    """Escolhe a candidata da etapa com rodízio: nunca repete a do dia anterior se houver outra.
+
+    Se o destaque de ontem está entre as candidatas, avança para a seguinte da lista
+    (voltando ao início no fim); se não está, fica com a primeira.
+    """
+    pool = stage_pool(candidates, used_ids, used_topics, today)
+    if not pool:
+        return None, None
+    order = [pid for pid, _ in pool]
+    if previous_id in order:
+        return pool[(order.index(previous_id) + 1) % len(pool)]
+    return pool[0]
 
 def request(path, params=None):
     url = BASE + path
@@ -194,8 +221,9 @@ def compose(previous, new_candidates, voting, approved, now):
         used_ids.add(slots["nova"][0])
         if slots["nova"][1]:
             used_topics.add(slots["nova"][1])
-    for stage, candidates in (("pauta", voting), ("aprovada", approved)):
-        chosen, topic = best_stage(candidates, used_ids, used_topics, today)
+    yesterday = {int(r["posicao"]): int(r["proposicao_id"]) for r in previous}
+    for position, (stage, candidates) in enumerate((("pauta", voting), ("aprovada", approved)), start=1):
+        chosen, topic = best_stage(candidates, used_ids, used_topics, today, yesterday.get(position))
         if chosen is None:
             # Reserva: outra proposta nova qualificada (marcada como nova) ou um destaque anterior.
             while fresh and fresh[0][0] in used_ids:
