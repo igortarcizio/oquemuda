@@ -86,6 +86,7 @@ Desde 27/11/2026 cada posição é de uma etapa (campo `criterio`):
 
 - A data da etapa é a `dataHora` da situação oficial (`dados_oficiais.statusProposicao`). Pronta para pauta **não** é votação agendada.
 - Nas etapas, ficam de fora homenagens, datas comemorativas, concessões de rádio, tratados, créditos extraordinários e atos sem efeito descrito na ementa (`stage_relevance`). A ordem considera tema, públicos afetados e efeito; depois, tema diferente dos outros destaques; depois, a movimentação mais recente.
+- **Rodízio diário nas etapas:** as posições de pauta e aprovada não repetem o destaque do dia anterior quando há alternativa. As até 5 melhores candidatas da etapa (a no máximo 3 pontos da primeira; se a janela de 21 dias tiver só uma, completa com a de 60) entram numa fila, e a cada dia a vaga avança para a próxima, voltando ao início no fim. Com uma única candidata, ela fica.
 - A proposta nova segue a regra anterior: só troca quando há novidade qualificada (`relevance`), com diversidade de temas.
 - **Sem candidata numa etapa** (por exemplo, no recesso), a posição recebe outra proposta nova qualificada, gravada como `etapa_nova_v2`; sem nenhuma, um destaque anterior. As três posições nunca ficam vazias nem repetidas.
 - No site, a etiqueta de situação dos destaques é o rótulo principal do card e sempre mostra a situação real ("Apresentada" aparece como "Nova proposta").
