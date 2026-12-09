@@ -40,6 +40,9 @@ export function badge(status,highlight=false){
  const label=highlight&&data.label===STATUS.introduced.label?'Nova proposta':data.label;
  return '<span class="status-badge '+safeText(data.tone)+(highlight?' stage':'')+'" title="'+safeText(data.detail||data.label)+'">'+safeText(label)+'</span>';
 }
+// Destaques sem texto da redação usam o resumo da IA (p.aiResumo / p.aiAreas); o selo deixa claro de onde veio.
+const AI_SEAL='<span class="seal ai-seal" title="Resumo gerado por inteligência artificial a partir do texto integral da proposta. Confira o texto oficial.">Resumo por IA</span>';
+const aiLead=(p,reviewed)=>!reviewed&&typeof p.aiResumo==='string'&&p.aiResumo.trim()?p.aiResumo.trim():'';
 const SEAL='<span class="seal"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Explicado pela redação</span>';
 const saveButton=(p,saved,label='+ Salvar')=>'<button class="savebtn '+(saved?'saved':'')+'" type="button" data-save="'+Number(p.id)+'" aria-pressed="'+String(saved)+'" aria-label="'+(saved?'Remover dos salvos':'Salvar')+' '+safeText(ref(p))+'">'+(saved?'✓ Salvo':label)+'</button>';
 // Ações do rodapé do card: compartilhar (só ícone) + salvar.
@@ -81,14 +84,14 @@ const titleWait=(p,e,reviewed)=>aiTitleEligible(p,e,reviewed)&&!knownAiTitle(p.i
  */
 export function card(p,status,saved,{highlight=false}={}){
  const e=editorial(p),reviewed=isReviewed(e),area=themeOf(p,e);
- const laws=reviewed?'':amendedLaws(p.ementa);
+ const laws=reviewed?'':amendedLaws(p.ementa),ai=highlight?aiLead(p,reviewed):'';
  return '<article class="card civic-card '+(reviewed?'reviewed':'auto')+'" data-area="'+safeText(area)+'">'+
    '<div class="card-top">'+topicLabel(area)+statusSlot(p,status,highlight)+'</div>'+
    '<p class="docref">'+safeText(ref(p))+' · '+safeText(cardDate(p,status))+'</p>'+
    '<h3><a class="card-link" href="#/tema/'+Number(p.id)+'"'+titleWait(p,e,reviewed)+'>'+safeText(cardTitle(p,e,reviewed))+'</a></h3>'+
-   (reviewed?'<p class="card-lead">'+safeText(conciseImpact(e.impacto))+'</p>':laws?'<p class="changes"><b>Altera:</b> '+safeText(laws)+'</p>':'')+
+   (reviewed?'<p class="card-lead">'+safeText(conciseImpact(e.impacto))+'</p>':highlight&&ai?'<p class="card-lead">'+safeText(conciseImpact(ai,160))+'</p>':laws?'<p class="changes"><b>Altera:</b> '+safeText(laws)+'</p>':'')+
    subjectLinks(p)+
-   '<div class="card-bottom">'+(reviewed?SEAL:'<span class="read-hint" aria-hidden="true">Ler ficha →</span>')+cardActions(p,e,saved)+'</div></article>';
+   '<div class="card-bottom">'+(reviewed?SEAL:highlight&&ai?AI_SEAL:'<span class="read-hint" aria-hidden="true">Ler ficha →</span>')+cardActions(p,e,saved)+'</div></article>';
 }
 
 /**
@@ -97,11 +100,13 @@ export function card(p,status,saved,{highlight=false}={}){
  */
 export function editorialFeature(p,status,saved){
  const e=editorial(p),reviewed=isReviewed(e),area=themeOf(p,e);
- const lead=reviewed?conciseImpact(e.impacto,200):amendedLaws(p.ementa)?'Altera: '+amendedLaws(p.ementa)+'.':'';
- const publicos=Array.isArray(e.publicos)?e.publicos.filter(Boolean):[];
+ const ai=aiLead(p,reviewed);
+ const lead=reviewed?conciseImpact(e.impacto,200):ai?conciseImpact(ai,220):amendedLaws(p.ementa)?'Altera: '+amendedLaws(p.ementa)+'.':'';
+ const own=Array.isArray(e.publicos)?e.publicos.filter(Boolean):[];
+ const publicos=own.length?own:(!reviewed&&ai&&Array.isArray(p.aiAreas)?p.aiAreas.filter(Boolean):[]);
  return '<article class="editorial-feature" data-area="'+safeText(area)+'">'+
    '<div class="feature-main">'+
-    '<div class="meta-row">'+statusSlot(p,status,true)+topicLabel(area)+(reviewed?SEAL:'')+'</div>'+
+    '<div class="meta-row">'+statusSlot(p,status,true)+topicLabel(area)+(reviewed?SEAL:ai?AI_SEAL:'')+'</div>'+
     '<p class="docref">'+safeText(ref(p))+' · apresentado em '+safeText(dateBR(p.dataApresentacao))+'</p>'+
     '<h3 class="'+(reviewed?'':'auto')+'"><a class="card-link" href="#/tema/'+Number(p.id)+'"'+titleWait(p,e,reviewed)+'>'+safeText(cardTitle(p,e,reviewed))+'</a></h3>'+
     (lead?'<p class="feature-lead">'+safeText(lead)+'</p>':'')+

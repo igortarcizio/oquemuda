@@ -5,13 +5,13 @@ import {STATUS,APPROVED_CODES,CLOSED_CODES} from './lib/status.js?v=status-apres
 import {jointListHTML} from './lib/apensacao.js';
 import {parseSearch,refLabel} from './lib/search.js?v=busca-texto-1';
 import {getSaved,isSaved,toggleSaved,savedCount} from './lib/storage.js';
-import {card,editorialFeature,skeleton,pagination,detailPage,infoPage,badge} from './ui/components.js?v=editorial-titles-lote-030';
+import {card,editorialFeature,skeleton,pagination,detailPage,infoPage,badge} from './ui/components.js?v=foco-resumo-ia-1';
 import {toggleHistory} from './lib/tramitacoes.js?v=senado-1';
 import {filterVotes} from './lib/votacoes.js?v=status-apresentada';
 import {editorialAllowed,selectEditorial} from './lib/editorial.js';
 import {mountRelated,stopRelated} from './ui/related-proposals.js';
 import {mountVotes,stopVotes} from './ui/reader-votes.js?v=modulos-2';
-import {mountAiSummary,stopAiSummary,watchCardTitles,prefetchAiTitles} from './ui/ai-summary.js?v=editorial-titles-lote-030';
+import {mountAiSummary,stopAiSummary,watchCardTitles,prefetchAiTitles,fetchAiHighlights} from './ui/ai-summary.js?v=foco-resumo-ia-1';
 import {mountReport,stopReport} from './ui/report-problem.js?v=1';
 import {openShare,closeShare} from './ui/share-menu.js?v=1';
 
@@ -310,7 +310,12 @@ async function showList(){
    finally{state.featuredLoading=false}
   }
   // Títulos curtos antes de desenhar: o card já nasce com eles (sem piscar o título longo).
-  if(state.featuredResult?.items?.length)await prefetchAiTitles(state.featuredResult.items.map(p=>p.id));
+  if(state.featuredResult?.items?.length){
+   const ids=state.featuredResult.items.map(p=>p.id);
+   // Resumo e áreas da IA para os destaques sem texto da redação (frase sob o título e "Quem pode ser afetado").
+   const [,ai]=await Promise.all([prefetchAiTitles(ids),Promise.race([fetchAiHighlights(ids),new Promise(r=>setTimeout(()=>r(null),1500))])]);
+   if(ai)for(const p of state.featuredResult.items){const r=ai.get(Number(p.id));if(r){p.aiResumo=r.resumo;p.aiAreas=r.areas}}
+  }
   if(id!==sequence)return;
   renderEditorial();
   const excludeIds=shouldFeature?state.featuredResult?.items.filter(p=>(state.type==='Todos'||p.siglaTipo===state.type)&&(state.year==='Todos'||String(p.ano)===String(state.year))).map(p=>p.id)||[]:[];
