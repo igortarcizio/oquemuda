@@ -166,3 +166,25 @@ class StageTests(unittest.TestCase):
 
 if __name__=="__main__":
     unittest.main()
+
+class SameDayGuardTests(unittest.TestCase):
+    def rows(self, stamp):
+        return [{"posicao":i,"proposicao_id":10+i,"selecionado_em":stamp} for i in (1,2,3)]
+
+    def test_selection_from_today_in_brasilia_is_kept(self):
+        # 10/12 às 00:20 em Brasília = 03:20 UTC; uma nova tentativa às 09:00 UTC não gira de novo.
+        now = dt.datetime(2026,12,10,9,0,tzinfo=dt.timezone.utc)
+        self.assertTrue(selector.already_selected_today(self.rows("2026-12-10T03:20:00+00:00"), now))
+
+    def test_selection_from_yesterday_rotates(self):
+        now = dt.datetime(2026,12,10,3,11,tzinfo=dt.timezone.utc)
+        self.assertFalse(selector.already_selected_today(self.rows("2026-12-09T19:35:00+00:00"), now))
+
+    def test_late_evening_utc_counts_as_brasilia_day(self):
+        # 10/12 01:30 UTC ainda é dia 9 em Brasília: a seleção do dia 10 precisa rodar.
+        now = dt.datetime(2026,12,10,3,11,tzinfo=dt.timezone.utc)
+        self.assertFalse(selector.already_selected_today(self.rows("2026-12-10T01:30:00+00:00"), now))
+
+    def test_unreadable_date_does_not_block(self):
+        now = dt.datetime(2026,12,10,9,0,tzinfo=dt.timezone.utc)
+        self.assertFalse(selector.already_selected_today(self.rows("sem data"), now))

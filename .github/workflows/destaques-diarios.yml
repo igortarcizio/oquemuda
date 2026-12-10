@@ -1,0 +1,40 @@
+name: Selecionar destaques do dia
+# Job curto e separado do import anual (sync-bulk), que só rodava no meio da tarde.
+# O cron do GitHub atrasa horas e às vezes pula disparos; por isso há várias tentativas
+# a partir da meia-noite de Brasília. O seletor ignora as tentativas depois da primeira
+# que der certo no dia (não gira os destaques duas vezes).
+on:
+  workflow_dispatch:
+    inputs:
+      forcar:
+        description: 'Refazer a seleção mesmo se a de hoje já existir'
+        type: boolean
+        default: false
+  schedule:
+    - cron: '11 3 * * *'   # 00:11 em Brasília
+    - cron: '41 4 * * *'   # 01:41
+    - cron: '23 6 * * *'   # 03:23
+    - cron: '47 8 * * *'   # 05:47
+    - cron: '19 10 * * *'  # 07:19
+concurrency:
+  group: destaques-diarios
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  selecionar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validar seletor de destaques
+        run: python -m unittest discover -s tests -p 'test_daily_selection.py' -v
+      - name: Selecionar destaques
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          FORCAR_SELECAO: ${{ inputs.forcar && '1' || '0' }}
+        run: python -u scripts/selecionar_destaques.py

@@ -272,11 +272,32 @@ def update_seen(ids):
         "Prefer":"return=minimal"})
     with urllib.request.urlopen(req,timeout=25) as response:response.read()
 
+# O site mostra "Seleção de <dia>" no fuso de Brasília; o rodízio segue o mesmo dia.
+BRASILIA = dt.timezone(dt.timedelta(hours=-3))
+
+def selection_day(value):
+    """Dia (em Brasília) em que uma seleção foi gravada; None se a data não puder ser lida."""
+    try:
+        stamp = dt.datetime.fromisoformat(str(value).replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    if stamp.tzinfo is None:
+        stamp = stamp.replace(tzinfo=dt.timezone.utc)
+    return stamp.astimezone(BRASILIA).date()
+
+def already_selected_today(previous, now):
+    """Vários disparos por dia (o cron do GitHub atrasa) não podem girar os destaques mais de uma vez."""
+    today = now.astimezone(BRASILIA).date()
+    return bool(previous) and all(selection_day(row.get("selecionado_em")) == today for row in previous)
+
 def main():
     previous = request("destaques_diarios", {"select":"posicao,proposicao_id,selecionado_em,criterio,candidatos_avaliados",
                                            "order":"posicao.asc"})
     if len(previous) != 3:
         raise RuntimeError("Seleção anterior incompleta; atualização cancelada")
+    if already_selected_today(previous, dt.datetime.now(dt.timezone.utc)) and os.environ.get("FORCAR_SELECAO") != "1":
+        print("Destaques de hoje já selecionados; nada a fazer.", flush=True)
+        return
     start = dt.date.today() - dt.timedelta(days=12)
     candidates = []
     for offset in range(0, 4000, 1000):

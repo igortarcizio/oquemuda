@@ -298,6 +298,9 @@ async function showList(){
  // Não deixar o visitante preso nos skeletons durante instabilidade externa.
  const shouldFeatureNow=editorialAllowed(state,DEFAULT_YEAR);
  if(shouldFeatureNow&&!state.featuredResult)state.featuredResult=readSession(FEATURED_KEY);
+ // Já marca os destaques como "carregando" antes de desenhar a cópia local: sem isto,
+ // renderEditorial cai na escolha da reserva local e ela pisca antes da seleção do dia.
+ if(shouldFeatureNow&&state.featuredResult?.items?.length!==3)state.featuredLoading=true;
  const kept=readSession(listKey());
  if(kept?.items?.length){
   // Mesma consulta vista há pouco: reaparece idêntica; o banco só confirma depois.
