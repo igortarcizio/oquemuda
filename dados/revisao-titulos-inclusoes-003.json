@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "review_scope": "new_row_before_cursor",
+  "source_table": "public.proposicoes",
+  "source_project": "ltihbrlamevhmjjlsphc",
+  "publication_status": "pending_deployment",
+  "visual_checked_at": null,
+  "visual_retry_required": true,
+  "records": [
+    {
+      "id": 2162116,
+      "reference": "PEC 7/2026",
+      "ementa_sha256": "db995555ea9f05afa0837b27cfe18c0535f3a98b7386160f2dff1dec8fffad4a",
+      "title": "Reserva recursos mínimos para financiar a assistência social (SUAS)",
+      "editorial_status": "revised",
+      "review_reason": "new_row_before_cursor",
+      "official_source": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173841",
+      "official_sheet_consulted": true,
+      "publication_status": "pending_deployment",
+      "published_commit": null,
+      "visual_status": "pending",
+      "visual_checked_at": null,
+      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
+      "visual_commit": null
+    }
+  ]
+}

@@ -60,6 +60,7 @@ export function isReviewed(editorial={}){
 
 
 const editorialTitles = {
+  2162116: "Reserva recursos mínimos para financiar a assistência social (SUAS)",
   2528424: "Cria cadastro e assistência consular para brasileiros em viagens de risco",
   2528425: "Prevê regularização de passivos ambientais em propriedades rurais",
   2528433: "Endurece combate a material de abuso sexual infantil criado com IA",
