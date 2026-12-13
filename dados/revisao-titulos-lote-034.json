@@ -71,7 +71,7 @@
       "published_commit": null,
       "visual_status": "pending",
       "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
+      "visual_note": "Falha inicial do simulador: card de teste sem ementa retornou texto de reserva para título já adequado. Título conferido registrado explicitamente por ID; reteste pendente.",
       "visual_commit": null
     },
     {
@@ -919,7 +919,7 @@
       "published_commit": null,
       "visual_status": "pending",
       "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
+      "visual_note": "Falha inicial do simulador: card de teste sem ementa retornou texto de reserva para título já adequado. Título conferido registrado explicitamente por ID; reteste pendente.",
       "visual_commit": null
     },
     {
@@ -1271,7 +1271,7 @@
       "published_commit": null,
       "visual_status": "pending",
       "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
+      "visual_note": "Falha inicial do simulador: card de teste sem ementa retornou texto de reserva para título já adequado. Título conferido registrado explicitamente por ID; reteste pendente.",
       "visual_commit": null
     },
     {
@@ -1495,7 +1495,7 @@
       "published_commit": null,
       "visual_status": "pending",
       "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
+      "visual_note": "Falha inicial do simulador: card de teste sem ementa retornou texto de reserva para título já adequado. Título conferido registrado explicitamente por ID; reteste pendente.",
       "visual_commit": null
     },
     {

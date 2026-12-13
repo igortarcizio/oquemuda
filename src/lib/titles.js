@@ -60,6 +60,13 @@ export function isReviewed(editorial={}){
 
 
 const editorialTitles = {
+  2529980: "Reconhece Rio Novo do Sul (Espírito Santo) como Capital Nacional do Juçara",
+  2531613: "Cria o Dia Nacional da Consolidação da Independência do Brasil",
+  2531940: "Cria o Dia Nacional do Associativismo",
+  2532036: "Cria o Dia Nacional do Bibliófilo",
+  2144224: "Cria o Dia Nacional do Protetor de Animais",
+  2152652: "Cria o Dia Nacional da Cistinose",
+  2164345: "Aprova o Plano Nacional de Assistência Social",
   464231: "Garante imunobiológicos especiais a pessoas com deficiência perto de casa",
   478832: "Dá nome de Reitor Gilberto Benetti a trecho da BR-287 em Santa Maria",
   484725: "Facilita atualizar o nome dos pais no registro civil dos filhos",
