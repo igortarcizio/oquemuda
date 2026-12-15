@@ -6,9 +6,9 @@
   "batch_end_id": 2535370,
   "source_table": "public.proposicoes",
   "source_project": "ltihbrlamevhmjjlsphc",
-  "publication_status": "pending_deployment",
-  "visual_checked_at": null,
-  "visual_retry_required": true,
+  "publication_status": "confirmed",
+  "visual_checked_at": "2026-12-15T11:55:04.159Z",
+  "visual_retry_required": false,
   "records": [
     {
       "id": 2533204,
@@ -19,12 +19,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2533204",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2533214,
@@ -35,12 +35,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2533214",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2533217,
@@ -51,12 +51,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2533217",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2533306,
@@ -67,12 +67,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2533306",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2533311,
@@ -83,12 +83,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2533311",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2533387,
@@ -99,12 +99,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2533387",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2533388,
@@ -115,12 +115,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2533388",
       "official_sheet_consulted": true,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2533397,
@@ -131,12 +131,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2533397",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2533405,
@@ -147,12 +147,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2533405",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2533413,
@@ -163,12 +163,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2533413",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2533415,
@@ -179,12 +179,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2533415",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2533491,
@@ -195,12 +195,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2533491",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2533685,
@@ -211,12 +211,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2533685",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2533705,
@@ -227,12 +227,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2533705",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2533708,
@@ -243,12 +243,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2533708",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2533809,
@@ -259,12 +259,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2533809",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2533839,
@@ -275,12 +275,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2533839",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2533859,
@@ -291,12 +291,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2533859",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2533861,
@@ -307,12 +307,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2533861",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2533964,
@@ -323,12 +323,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2533964",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2533966,
@@ -339,12 +339,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2533966",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2533971,
@@ -355,12 +355,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2533971",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2533972,
@@ -371,12 +371,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2533972",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2533976,
@@ -387,12 +387,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2533976",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2534035,
@@ -403,12 +403,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2534035",
       "official_sheet_consulted": true,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2534103,
@@ -419,12 +419,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2534103",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2534108,
@@ -435,12 +435,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2534108",
       "official_sheet_consulted": true,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2534137,
@@ -451,12 +451,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2534137",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2534149,
@@ -467,12 +467,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2534149",
       "official_sheet_consulted": true,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2534151,
@@ -483,12 +483,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2534151",
       "official_sheet_consulted": true,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2534202,
@@ -499,12 +499,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2534202",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2534228,
@@ -515,12 +515,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2534228",
       "official_sheet_consulted": true,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2534271,
@@ -531,12 +531,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2534271",
       "official_sheet_consulted": true,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2534298,
@@ -547,12 +547,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2534298",
       "official_sheet_consulted": true,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2534324,
@@ -563,12 +563,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2534324",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2534329,
@@ -579,12 +579,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2534329",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2534336,
@@ -595,12 +595,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2534336",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2534337,
@@ -611,12 +611,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2534337",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2534350,
@@ -627,12 +627,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2534350",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2534401,
@@ -643,12 +643,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2534401",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2534402,
@@ -659,12 +659,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2534402",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2534410,
@@ -675,12 +675,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2534410",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2534462,
@@ -691,12 +691,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2534462",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2534529,
@@ -707,12 +707,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2534529",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2534532,
@@ -723,12 +723,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2534532",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2534565,
@@ -739,12 +739,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2534565",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2534589,
@@ -755,12 +755,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2534589",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2534613,
@@ -771,12 +771,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2534613",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2534618,
@@ -787,12 +787,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2534618",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2534749,
@@ -803,12 +803,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2534749",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2534782,
@@ -819,12 +819,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2534782",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2534850,
@@ -835,12 +835,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2534850",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2534897,
@@ -851,12 +851,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2534897",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2534899,
@@ -867,12 +867,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2534899",
       "official_sheet_consulted": true,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2534901,
@@ -883,12 +883,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2534901",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2534910,
@@ -899,12 +899,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2534910",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2534917,
@@ -915,12 +915,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2534917",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2534968,
@@ -931,12 +931,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2534968",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535045,
@@ -947,12 +947,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535045",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535258,
@@ -963,12 +963,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535258",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535328,
@@ -979,12 +979,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535328",
       "official_sheet_consulted": true,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535330,
@@ -995,12 +995,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535330",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535331,
@@ -1011,12 +1011,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535331",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535332,
@@ -1027,12 +1027,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535332",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535333,
@@ -1043,12 +1043,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535333",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535334,
@@ -1059,12 +1059,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535334",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535335,
@@ -1075,12 +1075,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535335",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535336,
@@ -1091,12 +1091,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535336",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535338,
@@ -1107,12 +1107,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535338",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535339,
@@ -1123,12 +1123,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535339",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535340,
@@ -1139,12 +1139,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535340",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535341,
@@ -1155,12 +1155,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535341",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535342,
@@ -1171,12 +1171,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535342",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535343,
@@ -1187,12 +1187,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535343",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535344,
@@ -1203,12 +1203,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535344",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535346,
@@ -1219,12 +1219,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535346",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535347,
@@ -1235,12 +1235,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535347",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535348,
@@ -1251,12 +1251,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535348",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535349,
@@ -1267,12 +1267,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535349",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535350,
@@ -1283,12 +1283,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535350",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535351,
@@ -1299,12 +1299,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535351",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535352,
@@ -1315,12 +1315,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535352",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535353,
@@ -1331,12 +1331,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535353",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535354,
@@ -1347,12 +1347,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535354",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535355,
@@ -1363,12 +1363,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535355",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535356,
@@ -1379,12 +1379,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535356",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535357,
@@ -1395,12 +1395,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535357",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535358,
@@ -1411,12 +1411,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535358",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535359,
@@ -1427,12 +1427,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535359",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535360,
@@ -1443,12 +1443,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535360",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535361,
@@ -1459,12 +1459,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535361",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535362,
@@ -1475,12 +1475,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535362",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535363,
@@ -1491,12 +1491,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535363",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535364,
@@ -1507,12 +1507,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535364",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535365,
@@ -1523,12 +1523,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535365",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535366,
@@ -1539,12 +1539,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535366",
       "official_sheet_consulted": true,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535367,
@@ -1555,12 +1555,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535367",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535368,
@@ -1571,12 +1571,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535368",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535369,
@@ -1587,12 +1587,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535369",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     },
     {
       "id": 2535370,
@@ -1603,12 +1603,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535370",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-15T11:55:04.159Z",
+      "visual_note": "Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49533990009. GitHub Pages publicado no workflow 49533990091.",
+      "visual_commit": "02deeabf32677c3c3d7607a1cd262022dde0c046"
     }
   ]
 }
