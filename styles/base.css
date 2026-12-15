@@ -1,5 +1,4 @@
 
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap');
 :root{
 --paper:oklch(.955 .014 88.7);--ink:oklch(.241 .024 241.4);--text:oklch(.448 .023 248.3);
 --line:oklch(.895 .021 88.7);--line-strong:oklch(.831 .027 87.9);--signal:oklch(.635 .186 31.8);--signal-ink:oklch(.5 .16 31);--highlight:oklch(.783 .154 89);--white:#fff;

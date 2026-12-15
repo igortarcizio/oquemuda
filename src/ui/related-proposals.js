@@ -1,7 +1,7 @@
-import {normalizeProposal,SourceError} from '../data/api.js';
+import {normalizeProposal,SourceError} from '../data/api.js?v=carga-rapida-1';
 import {safeText,ref,dateBR} from '../lib/text.js';
 import {proposalTags} from '../lib/tags.js';
-import {displayTitle} from '../lib/titles.js?v=editorial-titles-lote-005-regras';
+import {displayTitle} from '../lib/titles.js?v=editorial-titles-lote-036';
 
 const DB_URL='https://ltihbrlamevhmjjlsphc.supabase.co/rest/v1/proposicoes';
 const DB_KEY='sb_publishable_SoAeylRxXXv38jw34drQFA_nbgItFPE';

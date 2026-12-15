@@ -1,5 +1,5 @@
 import {ref,cleanText} from './text.js';
-import {displayTitle,TITLE_MAX} from './titles.js';
+import {displayTitle,TITLE_MAX} from './titles.js?v=editorial-titles-lote-036';
 import {classifyTags} from './tags.js';
 export function auditProposal(p,editorial={}){
  const title=displayTitle(p,editorial),tags=classifyTags(p.ementa),issues=[];

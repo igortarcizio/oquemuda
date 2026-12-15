@@ -2,11 +2,11 @@ import {cleanText, ref, classifyTheme} from '../lib/text.js';
 import {classifyTags} from '../lib/tags.js';
 import {normalizeStatus,isLaw,missingStatus} from '../lib/status.js?v=status-apresentada';
 import {THEME_TAGS} from '../lib/themes.js';
-import {normalizeTramitacoes,normalizeTextoAtual} from '../lib/tramitacoes.js';
+import {normalizeTramitacoes,normalizeTextoAtual} from '../lib/tramitacoes.js?v=senado-1';
 import {normalizeApensacao} from '../lib/apensacao.js';
 import {normalizeSenado} from '../lib/senado.js?v=senado-1';
 import {normalizeVotacoes} from '../lib/votacoes.js?v=status-apresentada';
-import {parseSearch,matchesToken} from '../lib/search.js';
+import {parseSearch,matchesToken} from '../lib/search.js?v=busca-texto-1';
 import {isTheme} from '../lib/temas-oficiais.js';
 const API='https://dadosabertos.camara.leg.br/api/v2';
 const TTL=15*60*1000,cache=new Map(),pending=new Map();
@@ -171,9 +171,16 @@ function searchable(p,search){
 }
 export function fromSnapshot({page=1,year='2026',type='PL',party='Todos',keywords='',tag='',area='Todos'}={}){
  if(party!=='Todos')return null; // Cache não traz autoria completa; jamais filtrar partido por suposição.
- const all=normalizedSnapshot();
  const search=parseSearch(keywords),r=search.ref;
  const sigla=search.sigla||(type!=='Todos'?type:'');
+ // Sem tema, tag nem busca, ano e tipo bastam para filtrar: só as 30 propostas da página são
+ // normalizadas (classificar as ~3.000 travava a página por segundos no celular).
+ if(!snapshotItems.length&&area==='Todos'&&!tag&&!search.query&&!r&&!search.tokens.length&&!search.exclude.length){
+  const filtered=(window.OBM_DATA?.items||[]).filter(p=>(year==='Todos'||String(Number(p.ano))===year)&&(!sigla||(p.siglaTipo||'PL')===sigla));
+  return {items:filtered.slice((page-1)*30,page*30).map(p=>normalizeProposal(p,getEditorial(p.id))),page,totalPages:Math.max(1,Math.ceil(filtered.length/30)),
+   hasNext:page<Math.ceil(filtered.length/30),source:'cópia parcial'};
+ }
+ const all=normalizedSnapshot();
  const filtered=r?all.filter(p=>p.numero===r.numero&&(!r.ano||p.ano===r.ano)&&(!r.sigla||p.siglaTipo===r.sigla)):
   all.filter(p=>(year==='Todos'||String(p.ano)===year)&&(!sigla||p.siglaTipo===sigla)
    &&(area==='Todos'||p.area===area)&&(!tag||p.tags.includes(tag))
@@ -323,7 +330,16 @@ export async function getJointProposals(id,{signal,fetchImpl=globalThis.fetch}={
 }
 
 /** Destaques persistidos: três posições, atualizadas somente quando há proposta nova qualificada. */
-export async function getDailyFeatured({signal}={}){
+export async function getDailyFeatured({signal:outer,timeoutMs=6000}={}){
+ // Sem limite de tempo, um banco lento deixava a lista inteira esperando pelos destaques.
+ const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),timeoutMs);
+ const abort=()=>controller.abort();outer?.addEventListener('abort',abort,{once:true});
+ if(outer?.aborted)controller.abort();
+ try{return await readDailyFeatured(controller.signal)}
+ catch(e){throw e instanceof SourceError?e:new SourceError('Destaques indisponíveis: '+(e?.message||'erro de conexão'))}
+ finally{clearTimeout(timer);outer?.removeEventListener('abort',abort)}
+}
+async function readDailyFeatured(signal){
  const root=DB_URL.replace(/\/proposicoes$/,'');
  const headers={apikey:DB_KEY,Accept:'application/json'};
  const list=await fetch(root+'/destaques_diarios?select=posicao,proposicao_id,selecionado_em&order=posicao.asc',{headers,signal});

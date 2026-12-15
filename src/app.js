@@ -1,5 +1,5 @@
 import {proposalTypeInfo} from './lib/proposal-types.js';
-import {getProposals,getDatabaseProposals,getDatabaseDetail,getDailyFeatured,getDetail,getAuthors,getParties,fromSnapshot,getJointProposals} from './data/api.js?v=editorial-titles-lote-036';
+import {getProposals,getDatabaseProposals,getDatabaseDetail,getDailyFeatured,getDetail,getAuthors,getParties,fromSnapshot,getJointProposals} from './data/api.js?v=carga-rapida-1';
 import {THEMES,safeText,ref,cleanText} from './lib/text.js';
 import {STATUS,APPROVED_CODES,CLOSED_CODES} from './lib/status.js?v=status-apresentada';
 import {jointListHTML} from './lib/apensacao.js';
@@ -9,7 +9,7 @@ import {card,editorialFeature,skeleton,pagination,detailPage,infoPage,badge} fro
 import {toggleHistory} from './lib/tramitacoes.js?v=senado-1';
 import {filterVotes} from './lib/votacoes.js?v=status-apresentada';
 import {editorialAllowed,selectEditorial} from './lib/editorial.js';
-import {mountRelated,stopRelated} from './ui/related-proposals.js';
+import {mountRelated,stopRelated} from './ui/related-proposals.js?v=carga-rapida-1';
 import {mountVotes,stopVotes} from './ui/reader-votes.js?v=modulos-2';
 import {mountAiSummary,stopAiSummary,watchCardTitles,prefetchAiTitles,fetchAiHighlights,cachedAiHighlight} from './ui/ai-summary.js?v=foco-resumo-ia-3';
 import {mountReport,stopReport} from './ui/report-problem.js?v=1';
@@ -17,6 +17,8 @@ import {openShare,closeShare} from './ui/share-menu.js?v=1';
 
 const $=id=>document.getElementById(id);
 const pageSize=30;
+// Quanto esperar o banco antes de mostrar a cópia local de reserva (ms).
+const SNAPSHOT_DELAY=1500;
 // Anos oferecidos no filtro = anos presentes no acervo (o banco cobre os mesmos anos da cópia local).
 const CURRENT_YEAR=new Date().getFullYear();
 const YEARS=(()=>{const y=[...new Set((window.OBM_DATA?.years||[]).map(Number).filter(Number.isInteger))].sort((a,b)=>b-a);return y.length?y:[CURRENT_YEAR,CURRENT_YEAR-1]})();
@@ -306,16 +308,28 @@ async function showList(){
   // Mesma consulta vista há pouco: reaparece idêntica; o banco só confirma depois.
   present(kept);
  }
- const snapshot=!kept&&!state.mode&&!state.tag?fromSnapshot({page:state.page,year:state.year,type:state.type,party:state.party,keywords,area:theme||'Todos'}):null;
- const hasSnapshot=!!kept?.items?.length||!!snapshot?.items?.length;
- if(snapshot?.items?.length){
-  // Títulos curtos antes da cópia local também, senão ela aparece com a ementa longa.
-  await prefetchAiTitles(snapshot.items.map(p=>p.id));
-  if(id!==sequence)return;
-  present(snapshot);
+ // Cópia local (dados/catalogo.js) só como reserva: montá-la normaliza ~3.000 propostas e
+ // trava a página por 0,5–3 s, conforme o aparelho. Só é montada se o banco demorar
+ // mais que SNAPSHOT_DELAY ou falhar; na maioria das visitas o banco responde antes.
+ const canSnapshot=!kept?.items?.length&&!state.mode&&!state.tag;
+ let snapshot=null,snapshotShown=false,settled=false;
+ const buildSnapshot=()=>{
+  if(!canSnapshot)return null;
+  snapshot??=fromSnapshot({page:state.page,year:state.year,type:state.type,party:state.party,keywords,area:theme||'Todos'});
+  return snapshot;
+ };
+ const showSnapshot=()=>{
+  if(settled||snapshotShown||id!==sequence)return;
+  const s=buildSnapshot();
+  if(!s?.items?.length)return;
+  snapshotShown=true;
+  present(s);
   $('listSubtitle').textContent='Exibimos a última versão disponível. Consultando atualizações…';
   announce('Propostas da cópia parcial exibidas. Consultando atualização oficial.');
- }
+ };
+ const snapshotTimer=canSnapshot?setTimeout(showSnapshot,SNAPSHOT_DELAY):null;
+ const finish=()=>{settled=true;clearTimeout(snapshotTimer)};
+ const hasSnapshot=()=>!!kept?.items?.length||snapshotShown;
  try{
   // Os destaques são obtidos antes da busca e retirados da listagem padrão.
   const shouldFeature=shouldFeatureNow;
@@ -325,6 +339,14 @@ async function showList(){
    catch{state.featuredResult=state.featuredResult||null}
    finally{state.featuredLoading=false}
   }
+  if(id!==sequence)return;
+  const excludeIds=shouldFeature?state.featuredResult?.items.filter(p=>(state.type==='Todos'||p.siglaTipo===state.type)&&(state.year==='Todos'||String(p.ano)===String(state.year))).map(p=>p.id)||[]:[];
+  const day=new Date();day.setUTCDate(day.getUTCDate()-30);
+  const presentedSince=state.mode==='recent'?day.toISOString().slice(0,10):'';
+  const args={page:state.page,year:state.year,type:state.type,party:state.party,keywords,tag:state.tag,theme,situationCodes,presentedSince,excludeIds,sort:effectiveSort(),signal:activeRequest.signal};
+  // A lista já é pedida ao banco enquanto os títulos dos destaques chegam (antes era uma
+  // espera depois da outra). O erro fica guardado e é tratado abaixo, como antes.
+  const listRequest=getDatabaseProposals(args).then(value=>({value}),error=>({error}));
   // Títulos curtos antes de desenhar: o card já nasce com eles (sem piscar o título longo).
   if(state.featuredResult?.items?.length){
    const ids=state.featuredResult.items.map(p=>p.id);
@@ -334,16 +356,15 @@ async function showList(){
   }
   if(id!==sequence)return;
   renderEditorial();
-  const excludeIds=shouldFeature?state.featuredResult?.items.filter(p=>(state.type==='Todos'||p.siglaTipo===state.type)&&(state.year==='Todos'||String(p.ano)===String(state.year))).map(p=>p.id)||[]:[];
-  const day=new Date();day.setUTCDate(day.getUTCDate()-30);
-  const presentedSince=state.mode==='recent'?day.toISOString().slice(0,10):'';
-  const args={page:state.page,year:state.year,type:state.type,party:state.party,keywords,tag:state.tag,theme,situationCodes,presentedSince,excludeIds,sort:effectiveSort(),signal:activeRequest.signal};
   let result;
-  try{result=await getDatabaseProposals(args)}
-  catch(dbError){
+  const listed=await listRequest;
+  if(!listed.error)result=listed.value;
+  else{
    // Não retornar ao filtro de apenas 30 da Câmara nos modos legislativos.
    // A API da Câmara não filtra por etapa, assunto ou tema antes da paginação: sem o banco, avisar em vez de simular.
    if(state.mode||state.tag||theme)throw new Error('A busca de propostas está temporariamente indisponível.');
+   // Banco fora do ar: a reserva local aparece já, enquanto a Câmara (mais lenta) responde.
+   showSnapshot();
    result=await getProposals(args);
   }
   // Número de proposta fora do acervo do site: confere direto na Câmara.
@@ -354,7 +375,8 @@ async function showList(){
   if(id!==sequence)return;
   // O banco é a fonte completa: se ele respondeu, vale a resposta dele, mesmo vazia.
   // A cópia parcial só fica quando a consulta ao vivo da Câmara (plano B) volta vazia.
-  if(result.items.length||!hasSnapshot||result.source==='banco de dados'){
+  finish();
+  if(result.items.length||!hasSnapshot()||result.source==='banco de dados'){
    if(result.source==='banco de dados')keepSession(listKey(),result);
    present(result);
   }else{
@@ -363,7 +385,8 @@ async function showList(){
   }
  }catch(error){
   if(id!==sequence)return;
-  if(hasSnapshot){
+  showSnapshot();finish();
+  if(hasSnapshot()){
    $('listSubtitle').textContent='Não foi possível atualizar os dados agora. Exibimos a última versão disponível.';
    setFooter('Fonte: Câmara dos Deputados. Atualização indisponível; os dados exibidos podem estar desatualizados.');
    return;
