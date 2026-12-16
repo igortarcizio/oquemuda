@@ -6,9 +6,9 @@
   "batch_end_id": 1229705,
   "source_table": "public.proposicoes",
   "source_project": "ltihbrlamevhmjjlsphc",
-  "publication_status": "pending_deployment",
-  "visual_checked_at": null,
-  "visual_retry_required": true,
+  "publication_status": "confirmed",
+  "visual_checked_at": "2026-12-16T11:49:42.200Z",
+  "visual_retry_required": false,
   "records": [
     {
       "id": 622076,
@@ -19,12 +19,12 @@
       "review_reason": "backfill_inclusion",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/622076",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "04db8cbbccd39548b93e13a5a4f2cb265771ea07",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-16T11:49:42.200Z",
+      "visual_note": "Reteste Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49789562056. GitHub Pages publicado no workflow 49789562063.",
+      "visual_commit": "04db8cbbccd39548b93e13a5a4f2cb265771ea07"
     },
     {
       "id": 1229705,
@@ -35,12 +35,12 @@
       "review_reason": "backfill_inclusion",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1229705",
       "official_sheet_consulted": false,
-      "publication_status": "pending_deployment",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "04db8cbbccd39548b93e13a5a4f2cb265771ea07",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-16T11:49:42.200Z",
+      "visual_note": "Reteste Chromium com Newsreader local: título completo e igual em card, destaque e ficha; 1440, 375 e 320 px; até cinco linhas; sem falhas no workflow 49789562056. GitHub Pages publicado no workflow 49789562063.",
+      "visual_commit": "04db8cbbccd39548b93e13a5a4f2cb265771ea07"
     }
   ]
 }
