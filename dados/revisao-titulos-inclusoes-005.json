@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "batch_size": 2,
+  "acervo_order": "id ASC",
+  "batch_start_id": 622076,
+  "batch_end_id": 1229705,
+  "source_table": "public.proposicoes",
+  "source_project": "ltihbrlamevhmjjlsphc",
+  "publication_status": "pending_deployment",
+  "visual_checked_at": null,
+  "visual_retry_required": true,
+  "records": [
+    {
+      "id": 622076,
+      "reference": "PL 5627/2026",
+      "ementa_sha256": "4f3d36a0850ad6ecaf0583d48977a6a517729e3f67f7988e4427f4031d138dfc",
+      "title": "Cria cargos efetivos na secretaria do TRT da 10ª Região",
+      "editorial_status": "revised",
+      "review_reason": "backfill_inclusion",
+      "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/622076",
+      "official_sheet_consulted": false,
+      "publication_status": "pending_deployment",
+      "published_commit": null,
+      "visual_status": "pending",
+      "visual_checked_at": null,
+      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
+      "visual_commit": null
+    },
+    {
+      "id": 1229705,
+      "reference": "PL 5283/2026",
+      "ementa_sha256": "5d620aa8be0f49c4b861dfa18568f0fc361413df0effbcc2ee8e19e162fc47f4",
+      "title": "Cria Varas do Trabalho na jurisdição do TRT da 1ª Região",
+      "editorial_status": "revised",
+      "review_reason": "backfill_inclusion",
+      "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/1229705",
+      "official_sheet_consulted": false,
+      "publication_status": "pending_deployment",
+      "published_commit": null,
+      "visual_status": "pending",
+      "visual_checked_at": null,
+      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
+      "visual_commit": null
+    }
+  ]
+}
