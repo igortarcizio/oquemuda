@@ -990,7 +990,7 @@
       "id": 2536291,
       "reference": "PL 3406/2025",
       "ementa_sha256": "032c16d3faf002154ee7c54cee449dbfd6837632a98ab49df1a4225f896c76c2",
-      "title": "Suspende temporariamente tributos de exportadoras atingidas por barreiras comerciais que preservem empregos",
+      "title": "Suspende tributos de exportadoras afetadas por barreiras externas que mantiverem empregos",
       "editorial_status": "revised",
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2536291",
@@ -999,7 +999,7 @@
       "published_commit": null,
       "visual_status": "pending",
       "visual_checked_at": null,
-      "visual_note": "Aguardando checagem Chromium com Newsreader em 1440, 375 e 320 px.",
+      "visual_note": "Primeiro teste: seis linhas no destaque a 320 px no workflow 49789351997. Título encurtado; aguarda novo teste com Newsreader em 1440, 375 e 320 px.",
       "visual_commit": null
     },
     {

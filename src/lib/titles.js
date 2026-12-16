@@ -121,7 +121,7 @@ const editorialTitles = {
   2536233: "Aumenta penas para furto, roubo e receptação de celulares e outros eletrônicos",
   2536277: "Permite compensar créditos de energia renovável entre áreas de concessão distintas",
   2536287: "Afasta crime de invasão de domicílio em inspeções de saneamento ou controle sanitário",
-  2536291: "Suspende temporariamente tributos de exportadoras atingidas por barreiras comerciais que preservem empregos",
+  2536291: "Suspende tributos de exportadoras afetadas por barreiras externas que mantiverem empregos",
   2536293: "Exige avaliação periódica dos efeitos do Imposto de Renda sobre gênero e raça",
   2536567: "Oferece teste de rastreamento ocular no SUS para detectar autismo",
   2536612: "Proíbe taxa de conveniência na venda online de ingressos culturais e esportivos",
