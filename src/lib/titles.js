@@ -137,7 +137,7 @@ const editorialTitles = {
   2538616: "Exige identificação visual em veículos custeados com recursos públicos",
   2538657: "Cria o Estatuto da Pessoa Neurodivergente",
   2538714: "Rota do Vinho do Sul de Minas poderá ser reconhecida como manifestação cultural nacional",
-  2538782: "Permite a divulgação de imagens de pessoas flagradas cometendo crimes dentro de estabelecimentos comerciais",
+  2538782: "Lojas poderão divulgar imagens de pessoas flagradas cometendo crimes",
   2538784: "Doações à assistência social poderão ter incentivo no Imposto de Renda",
   2538793: "Contribuição sobre plataformas digitais poderá financiar tecnologia e transferência de renda",
   2538801: "Tráfico de drogas com uso de aeronaves terá pena maior",
