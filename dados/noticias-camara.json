@@ -1,7 +1,27 @@
 {
   "source": "https://www.camara.leg.br/noticias/rss/ultimas-noticias",
-  "updated_at": "2026-12-18T17:47:06+00:00",
+  "updated_at": "2026-12-20T17:26:15+00:00",
   "items": [
+    {
+      "title": "Comissão aprova projeto que inclui diretrizes da Visão Zero no Código de Trânsito e reduz limites de velocidade",
+      "url": "https://www.camara.leg.br/noticias/1331636-comissao-aprova-projeto-que-inclui-diretrizes-da-visao-zero-no-codigo-de-transito-e-reduz-limites-de-velocidade",
+      "published_at": "2026-12-18T21:43:00+00:00"
+    },
+    {
+      "title": "Comissão de Constituição e Justiça aprova criação da Central do Jovem Trabalhador Inovador",
+      "url": "https://www.camara.leg.br/noticias/1331591-comissao-de-constituicao-e-justica-aprova-criacao-da-central-do-jovem-trabalhador-inovador",
+      "published_at": "2026-12-18T20:23:00+00:00"
+    },
+    {
+      "title": "Comissão aprova inclusão da prevenção de problemas reprodutivos na Lei do Planejamento Familiar",
+      "url": "https://www.camara.leg.br/noticias/1331628-comissao-aprova-inclusao-da-prevencao-de-problemas-reprodutivos-na-lei-do-planejamento-familiar",
+      "published_at": "2026-12-18T19:25:00+00:00"
+    },
+    {
+      "title": "Comissão aprova reconhecimento de direitos previdenciários a mulheres da pesca artesanal",
+      "url": "https://www.camara.leg.br/noticias/1331588-comissao-aprova-reconhecimento-de-direitos-previdenciarios-a-mulheres-da-pesca-artesanal",
+      "published_at": "2026-12-18T18:30:00+00:00"
+    },
     {
       "title": "Comissão aprova criação de programa de parentalidade consciente para pais em processo de divórcio",
       "url": "https://www.camara.leg.br/noticias/1331540-comissao-aprova-criacao-de-programa-de-parentalidade-consciente-para-pais-em-processo-de-divorcio",
@@ -11,26 +31,6 @@
       "title": "Comissão de Constituição e Justiça aprova proibição gradual do uso de amálgama na odontologia",
       "url": "https://www.camara.leg.br/noticias/1331453-comissao-de-constituicao-e-justica-aprova-proibicao-gradual-do-uso-de-amalgama-na-odontologia",
       "published_at": "2026-12-18T16:17:00+00:00"
-    },
-    {
-      "title": "Comissão aprova projeto que regulamenta a profissão de ecólogo",
-      "url": "https://www.camara.leg.br/noticias/1331479-comissao-aprova-projeto-que-regulamenta-a-profissao-de-ecologo",
-      "published_at": "2026-12-18T16:14:00+00:00"
-    },
-    {
-      "title": "Comissão de Constituição e Justiça aprova distinção entre câmbio manual e automático na CNH",
-      "url": "https://www.camara.leg.br/noticias/1331448-comissao-de-constituicao-e-justica-aprova-distincao-entre-cambio-manual-e-automatico-na-cnh",
-      "published_at": "2026-12-18T16:13:00+00:00"
-    },
-    {
-      "title": "Seminário debate políticas públicas para pessoas com deficiência",
-      "url": "https://www.camara.leg.br/noticias/1331371-seminario-debate-politicas-publicas-para-pessoas-com-deficiencia",
-      "published_at": "2026-12-18T14:49:00+00:00"
-    },
-    {
-      "title": "Lei institucionaliza Força Nacional do SUS",
-      "url": "https://www.camara.leg.br/noticias/1331405-lei-institucionaliza-forca-nacional-do-sus",
-      "published_at": "2026-12-18T14:25:00+00:00"
     }
   ]
 }
