@@ -60,6 +60,10 @@ export function isReviewed(editorial={}){
 
 
 const editorialTitles = {
+  2543120: "Tipifica como crime o linchamento",
+  2543149: "Proíbe acesso a redes sociais de caráter público por crianças de até 14 anos de idade",
+  2543172: "Veda a monetização de conteúdo digital que contenha erotização infantil",
+  2543191: "Exige identificação de conteúdo gerado por inteligência artificial",
   2542867: "Suspende limite de horário para funcionamento dos clubes de tiro",
   2542870: "Regulamenta a profissão de influenciador digital e define direitos e deveres",
   2542958: "Exige verificação de idade e controle parental para menores em plataformas digitais",
