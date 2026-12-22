@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - 'scripts/verify_title_layout.mjs'
+      - 'src/lib/titles.js'
       - 'dados/revisao-titulos-lote-013.json'
       - 'dados/revisao-titulos-regras-011.json'
       - 'dados/revisao-titulos-lote-014.json'
