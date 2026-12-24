@@ -1,7 +1,12 @@
 {
   "source": "https://www.camara.leg.br/noticias/rss/ultimas-noticias",
-  "updated_at": "2026-12-23T19:12:05+00:00",
+  "updated_at": "2026-12-24T19:01:55+00:00",
   "items": [
+    {
+      "title": "Comissão aprova criação de sistema nacional para mapear violência contra mulheres com deficiência",
+      "url": "https://www.camara.leg.br/noticias/1332465-comissao-aprova-criacao-de-sistema-nacional-para-mapear-violencia-contra-mulheres-com-deficiencia",
+      "published_at": "2026-12-23T20:22:00+00:00"
+    },
     {
       "title": "Comissão aprova projeto que estende benefício tributário de áreas de livre comércio a todos os estados do Norte",
       "url": "https://www.camara.leg.br/noticias/1332441-comissao-aprova-projeto-que-estende-beneficio-tributario-de-areas-de-livre-comercio-a-todos-os-estados-do-norte",
@@ -26,11 +31,6 @@
       "title": "Retrospectiva 2026: Câmara aprova PEC da Segurança, Lei Antifacção e aumenta penas",
       "url": "https://www.camara.leg.br/noticias/1332196-retrospectiva-2026-camara-aprova-pec-da-seguranca-lei-antifaccao-e-aumenta-penas",
       "published_at": "2026-12-23T13:55:00+00:00"
-    },
-    {
-      "title": "Retrospectiva 2026: Câmara aprovou cancelamento simplificado de assinaturas e medidas contra a obsolescência programada",
-      "url": "https://www.camara.leg.br/noticias/1332210-retrospectiva-2026-camara-aprovou-cancelamento-simplificado-de-assinaturas-e-medidas-contra-a-obsolescencia-programada",
-      "published_at": "2026-12-23T13:18:00+00:00"
     }
   ]
 }
