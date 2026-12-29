@@ -6,9 +6,9 @@
   "batch_end_id": 2668573,
   "source_table": "public.proposicoes",
   "source_project": "ltihbrlamevhmjjlsphc",
-  "publication_status": "pending",
-  "visual_checked_at": null,
-  "visual_retry_required": true,
+  "publication_status": "confirmed",
+  "visual_checked_at": "2026-12-29T11:20:15.016Z",
+  "visual_retry_required": false,
   "records": [
     {
       "id": 2668573,
@@ -19,12 +19,12 @@
       "review_reason": "backfill_inclusion",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668573",
       "official_sheet_consulted": true,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "de05f3d8c8c5356809319817092be77a9bdc1fcc",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:20:15.016Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52509432887; Pages 52509432885.",
+      "visual_commit": "de05f3d8c8c5356809319817092be77a9bdc1fcc"
     }
   ]
 }
