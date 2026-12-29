@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "batch_size": 1,
+  "acervo_order": "id ASC",
+  "batch_start_id": 2668573,
+  "batch_end_id": 2668573,
+  "source_table": "public.proposicoes",
+  "source_project": "ltihbrlamevhmjjlsphc",
+  "publication_status": "pending",
+  "visual_checked_at": null,
+  "visual_retry_required": true,
+  "records": [
+    {
+      "id": 2668573,
+      "reference": "MPV 1409/2026",
+      "ementa_sha256": "faaaede98b11f63c12c6b8db19c4a498b5a53a9f947c37a9e639dfa5b9b22cd3",
+      "title": "Abre crédito de R$ 3,02 bilhões para antecipar dívidas judiciais do Fundef",
+      "editorial_status": "revised",
+      "review_reason": "backfill_inclusion",
+      "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668573",
+      "official_sheet_consulted": true,
+      "publication_status": "pending",
+      "published_commit": null,
+      "visual_status": "pending",
+      "visual_checked_at": null,
+      "visual_note": null,
+      "visual_commit": null
+    }
+  ]
+}
