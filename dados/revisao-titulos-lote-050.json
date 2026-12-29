@@ -6,9 +6,9 @@
   "batch_end_id": 2561364,
   "source_table": "public.proposicoes",
   "source_project": "ltihbrlamevhmjjlsphc",
-  "publication_status": "pending",
-  "visual_checked_at": null,
-  "visual_retry_required": true,
+  "publication_status": "confirmed",
+  "visual_checked_at": "2026-12-29T11:15:52.350Z",
+  "visual_retry_required": false,
   "records": [
     {
       "id": 2560565,
@@ -19,12 +19,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560565",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560567,
@@ -35,12 +35,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560567",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560568,
@@ -51,12 +51,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560568",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560569,
@@ -67,12 +67,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560569",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560571,
@@ -83,12 +83,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560571",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560573,
@@ -99,12 +99,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560573",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560574,
@@ -115,12 +115,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560574",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560575,
@@ -131,12 +131,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560575",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560576,
@@ -147,12 +147,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560576",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560577,
@@ -163,12 +163,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560577",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560578,
@@ -179,12 +179,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560578",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560579,
@@ -195,12 +195,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560579",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560580,
@@ -211,12 +211,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560580",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560582,
@@ -227,12 +227,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560582",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560583,
@@ -243,12 +243,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560583",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560584,
@@ -259,12 +259,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560584",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560585,
@@ -275,12 +275,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560585",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560587,
@@ -291,12 +291,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560587",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560588,
@@ -307,12 +307,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560588",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560589,
@@ -323,12 +323,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560589",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560590,
@@ -339,12 +339,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560590",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560591,
@@ -355,12 +355,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560591",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560592,
@@ -371,12 +371,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560592",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560593,
@@ -387,12 +387,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560593",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560594,
@@ -403,12 +403,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560594",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560595,
@@ -419,12 +419,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560595",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560596,
@@ -435,12 +435,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560596",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560597,
@@ -451,12 +451,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560597",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560598,
@@ -467,12 +467,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560598",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560599,
@@ -483,12 +483,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560599",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560628,
@@ -499,12 +499,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560628",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560630,
@@ -515,12 +515,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560630",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560645,
@@ -531,12 +531,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560645",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560646,
@@ -547,12 +547,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560646",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560648,
@@ -563,12 +563,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560648",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560661,
@@ -579,12 +579,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560661",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560685,
@@ -595,12 +595,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560685",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560686,
@@ -611,12 +611,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560686",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560687,
@@ -627,12 +627,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560687",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560688,
@@ -643,12 +643,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560688",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560715,
@@ -659,12 +659,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560715",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560729,
@@ -675,12 +675,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560729",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560757,
@@ -691,12 +691,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560757",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560777,
@@ -707,12 +707,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560777",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560778,
@@ -723,12 +723,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560778",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560782,
@@ -739,12 +739,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560782",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560783,
@@ -755,12 +755,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560783",
       "official_sheet_consulted": true,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560884,
@@ -771,12 +771,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560884",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560885,
@@ -787,12 +787,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560885",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560886,
@@ -803,12 +803,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560886",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560887,
@@ -819,12 +819,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560887",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560888,
@@ -835,12 +835,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560888",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560889,
@@ -851,12 +851,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560889",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560890,
@@ -867,12 +867,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560890",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560891,
@@ -883,12 +883,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560891",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560893,
@@ -899,12 +899,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560893",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560894,
@@ -915,12 +915,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560894",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560895,
@@ -931,12 +931,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560895",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560897,
@@ -947,12 +947,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560897",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560910,
@@ -963,12 +963,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560910",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560917,
@@ -979,12 +979,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560917",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560931,
@@ -995,12 +995,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560931",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560939,
@@ -1011,12 +1011,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560939",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560965,
@@ -1027,12 +1027,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560965",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560972,
@@ -1043,12 +1043,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560972",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560976,
@@ -1059,12 +1059,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560976",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560978,
@@ -1075,12 +1075,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560978",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2560983,
@@ -1091,12 +1091,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560983",
       "official_sheet_consulted": true,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2561007,
@@ -1107,12 +1107,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2561007",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2561008,
@@ -1123,12 +1123,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2561008",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2561009,
@@ -1139,12 +1139,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2561009",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2561017,
@@ -1155,12 +1155,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2561017",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2561030,
@@ -1171,12 +1171,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2561030",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2561050,
@@ -1187,12 +1187,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2561050",
       "official_sheet_consulted": true,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2561171,
@@ -1203,12 +1203,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2561171",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2561190,
@@ -1219,12 +1219,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2561190",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2561198,
@@ -1235,12 +1235,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2561198",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2561200,
@@ -1251,12 +1251,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2561200",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2561205,
@@ -1267,12 +1267,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2561205",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2561262,
@@ -1283,12 +1283,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2561262",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2561269,
@@ -1299,12 +1299,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2561269",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2561294,
@@ -1315,12 +1315,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2561294",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2561299,
@@ -1331,12 +1331,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2561299",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2561314,
@@ -1347,12 +1347,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2561314",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2561330,
@@ -1363,12 +1363,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2561330",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2561331,
@@ -1379,12 +1379,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2561331",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2561335,
@@ -1395,12 +1395,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2561335",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2561336,
@@ -1411,12 +1411,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2561336",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2561353,
@@ -1427,12 +1427,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2561353",
       "official_sheet_consulted": true,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2561354,
@@ -1443,12 +1443,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2561354",
       "official_sheet_consulted": true,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2561355,
@@ -1459,12 +1459,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2561355",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2561356,
@@ -1475,12 +1475,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2561356",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2561357,
@@ -1491,12 +1491,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2561357",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2561358,
@@ -1507,12 +1507,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2561358",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2561359,
@@ -1523,12 +1523,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2561359",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2561360,
@@ -1539,12 +1539,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2561360",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2561361,
@@ -1555,12 +1555,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2561361",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2561362,
@@ -1571,12 +1571,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2561362",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2561363,
@@ -1587,12 +1587,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2561363",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     },
     {
       "id": 2561364,
@@ -1603,12 +1603,12 @@
       "review_reason": "stable_id_batch",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2561364",
       "official_sheet_consulted": false,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "daea3e9aab8e531e39814608d92680261c98ef69",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2026-12-29T11:15:52.350Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 52508771242; Pages 52508771357.",
+      "visual_commit": "daea3e9aab8e531e39814608d92680261c98ef69"
     }
   ]
 }
