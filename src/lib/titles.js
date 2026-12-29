@@ -60,6 +60,7 @@ export function isReviewed(editorial={}){
 
 
 const editorialTitles = {
+  2668573: "Abre crédito de R$ 3,02 bilhões para antecipar dívidas judiciais do Fundef",
   2560565: "Renova permissão para rádio educativa FM em João Pessoa (PB)",
   2560567: "Renova permissão para rádio FM em Américo Brasiliense (SP)",
   2560568: "Concede rádio em onda média em Novo Progresso (PA)",
