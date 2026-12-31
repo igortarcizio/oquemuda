@@ -1,35 +1,35 @@
 {
   "source": "https://www.camara.leg.br/noticias/rss/ultimas-noticias",
-  "updated_at": "2026-12-30T19:47:17+00:00",
+  "updated_at": "2026-12-31T20:02:25+00:00",
   "items": [
+    {
+      "title": "Prorrogada isenção de taxa de navegação de carga no Norte e Nordeste",
+      "url": "https://www.camara.leg.br/noticias/1333303-prorrogada-isencao-de-taxa-de-navegacao-de-carga-no-norte-e-nordeste",
+      "published_at": "2026-12-30T22:19:00+00:00"
+    },
+    {
+      "title": "Nova lei garante fala da defesa no julgamento de habeas corpus",
+      "url": "https://www.camara.leg.br/noticias/1333314-nova-lei-garante-fala-da-defesa-no-julgamento-de-habeas-corpus",
+      "published_at": "2026-12-30T21:18:00+00:00"
+    },
+    {
+      "title": "Nova lei garante assistência integral pelo SUS a vítimas de queimaduras",
+      "url": "https://www.camara.leg.br/noticias/1333235-nova-lei-garante-assistencia-integral-pelo-sus-a-vitimas-de-queimaduras",
+      "published_at": "2026-12-30T20:02:00+00:00"
+    },
+    {
+      "title": "Formação da base aliada será decisiva para as votações na Câmara e no Senado",
+      "url": "https://www.camara.leg.br/noticias/1333492-formacao-da-base-aliada-sera-decisiva-para-as-votacoes-na-camara-e-no-senado",
+      "published_at": "2026-12-30T19:50:00+00:00"
+    },
     {
       "title": "Orçamento de 2027 limita espaço para prioridades do novo governo",
       "url": "https://www.camara.leg.br/noticias/1332327-orcamento-de-2027-limita-espaco-para-prioridades-do-novo-governo",
       "published_at": "2026-12-30T19:27:00+00:00"
     },
     {
-      "title": "Nova lei garante assistência integral pelo SUS a vítimas de queimaduras",
-      "url": "https://www.camara.leg.br/noticias/1333235-nova-lei-garante-assistencia-integral-pelo-sus-a-vitimas-de-queimaduras",
-      "published_at": "2026-12-30T18:22:00+00:00"
-    },
-    {
-      "title": "Prorrogada isenção de taxa de navegação de carga no Norte e Nordeste",
-      "url": "https://www.camara.leg.br/noticias/1333303-prorrogada-isencao-de-taxa-de-navegacao-de-carga-no-norte-e-nordeste",
-      "published_at": "2026-12-30T18:19:00+00:00"
-    },
-    {
-      "title": "Nova lei garante fala da defesa no julgamento de habeas corpus",
-      "url": "https://www.camara.leg.br/noticias/1333314-nova-lei-garante-fala-da-defesa-no-julgamento-de-habeas-corpus",
-      "published_at": "2026-12-30T18:18:00+00:00"
-    },
-    {
       "title": "Lei prorroga prazo para estados usarem recursos destinados à internet em escolas públicas",
       "url": "https://www.camara.leg.br/noticias/1333220-lei-prorroga-prazo-para-estados-usarem-recursos-destinados-a-internet-em-escolas-publicas",
-      "published_at": "2026-12-30T18:18:00+00:00"
-    },
-    {
-      "title": "Lei prorroga até 2030 incentivo à inovação pelo BNDES",
-      "url": "https://www.camara.leg.br/noticias/1333336-lei-prorroga-ate-2030-incentivo-a-inovacao-pelo-bndes",
       "published_at": "2026-12-30T18:18:00+00:00"
     }
   ]
