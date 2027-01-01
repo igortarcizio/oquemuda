@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "batch_size": 3,
+  "acervo_order": "id ASC",
+  "batch_start_id": 2668641,
+  "batch_end_id": 2668643,
+  "source_table": "public.proposicoes",
+  "source_project": "ltihbrlamevhmjjlsphc",
+  "publication_status": "pending",
+  "visual_checked_at": null,
+  "visual_retry_required": true,
+  "records": [
+    {
+      "id": 2668641,
+      "reference": "MPV 1410/2026",
+      "ementa_sha256": "a8a9ba0ae7df949efd2c2e080400f687e00ac03ede4385cf42a12df91e4e08f4",
+      "title": "Abre R$ 87,2 milhões para fiscalização ambiental e combate a incêndios",
+      "editorial_status": "revised",
+      "review_reason": "backfill_inclusion",
+      "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668641",
+      "official_sheet_consulted": true,
+      "publication_status": "pending",
+      "published_commit": null,
+      "visual_status": "pending",
+      "visual_checked_at": null,
+      "visual_note": null,
+      "visual_commit": null
+    },
+    {
+      "id": 2668642,
+      "reference": "MPV 1411/2026",
+      "ementa_sha256": "fa3374694d373a8f9ddb2deef927bbc588f264d592e511dd893cf6cdc542f9b4",
+      "title": "Abre R$ 15,9 milhões para fiscalização e combate a incêndios florestais",
+      "editorial_status": "revised",
+      "review_reason": "backfill_inclusion",
+      "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668642",
+      "official_sheet_consulted": true,
+      "publication_status": "pending",
+      "published_commit": null,
+      "visual_status": "pending",
+      "visual_checked_at": null,
+      "visual_note": null,
+      "visual_commit": null
+    },
+    {
+      "id": 2668643,
+      "reference": "MPV 1412/2026",
+      "ementa_sha256": "03bd469f09243d6d865bdd971d7e4ec893f6b032c491aa25354e2861e4b22ad5",
+      "title": "Muda cálculo e rateio de apoio a produtores e cooperativas de etanol hidratado",
+      "editorial_status": "revised",
+      "review_reason": "backfill_inclusion",
+      "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668643",
+      "official_sheet_consulted": true,
+      "publication_status": "pending",
+      "published_commit": null,
+      "visual_status": "pending",
+      "visual_checked_at": null,
+      "visual_note": null,
+      "visual_commit": null
+    }
+  ]
+}
