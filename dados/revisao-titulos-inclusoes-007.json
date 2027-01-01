@@ -6,9 +6,9 @@
   "batch_end_id": 2668643,
   "source_table": "public.proposicoes",
   "source_project": "ltihbrlamevhmjjlsphc",
-  "publication_status": "pending",
-  "visual_checked_at": null,
-  "visual_retry_required": true,
+  "publication_status": "confirmed",
+  "visual_checked_at": "2027-01-01T11:12:40.149Z",
+  "visual_retry_required": false,
   "records": [
     {
       "id": 2668641,
@@ -19,12 +19,12 @@
       "review_reason": "backfill_inclusion",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668641",
       "official_sheet_consulted": true,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "bd41a310fa069199b1a983b286dd29526bdd3cbf",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2027-01-01T11:12:40.149Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 53130300602; Pages 53130300592.",
+      "visual_commit": "bd41a310fa069199b1a983b286dd29526bdd3cbf"
     },
     {
       "id": 2668642,
@@ -35,12 +35,12 @@
       "review_reason": "backfill_inclusion",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668642",
       "official_sheet_consulted": true,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "bd41a310fa069199b1a983b286dd29526bdd3cbf",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2027-01-01T11:12:40.149Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 53130300602; Pages 53130300592.",
+      "visual_commit": "bd41a310fa069199b1a983b286dd29526bdd3cbf"
     },
     {
       "id": 2668643,
@@ -51,12 +51,12 @@
       "review_reason": "backfill_inclusion",
       "official_source": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668643",
       "official_sheet_consulted": true,
-      "publication_status": "pending",
-      "published_commit": null,
-      "visual_status": "pending",
-      "visual_checked_at": null,
-      "visual_note": null,
-      "visual_commit": null
+      "publication_status": "confirmed",
+      "published_commit": "bd41a310fa069199b1a983b286dd29526bdd3cbf",
+      "visual_status": "confirmed",
+      "visual_checked_at": "2027-01-01T11:12:40.149Z",
+      "visual_note": "Chromium/Newsreader em 1440, 375 e 320 px: sem falhas. CI 53130300602; Pages 53130300592.",
+      "visual_commit": "bd41a310fa069199b1a983b286dd29526bdd3cbf"
     }
   ]
 }
